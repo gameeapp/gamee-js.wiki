@@ -10,7 +10,6 @@ In order to connect your game with Gamee you have to do five simple steps:
 
 ### Initial handshake with Gamee
 
-After game 
 
 ***
 
