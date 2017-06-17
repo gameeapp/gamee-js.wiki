@@ -1,1 +1,17 @@
-Planned updates
+# Gamee-JS v2.0.0 (remove beta)
+
+- Big documentation update
+  - Add "Introduction" section
+  - Update platform principles
+  - Update section "How to test games" and link it with emulator
+  - Add game sample
+  - Update features usage
+  - Add best practises
+  - API fixes
+  - Screen resolutions description
+- Bugfix
+  - Callbacks should return errors
+
+# Gamee-JS v2.1.0
+
+- Replace current buidling tool grunt with Webpack.
