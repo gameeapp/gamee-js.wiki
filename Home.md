@@ -1,42 +1,15 @@
-## Gamee Game Principles
+## Overview
 
-* No in-game menu. Players go directly to the game and our native UI guides them through the whole process.
-* We prefer games that are language independent. Try not to use any text if possible.
-* No adult content. Gamee games has no age minimum so the content must be appropriate for all ages.
-* Playable on iOS, Android and web. Since the games are coded in HTML 5 / Javascript it has to work on every mentioned platform.
-* Our default control system is portrait fullscreen. It's also possible to use some of our predefined controllers (link to the controllers section).
-* Games on gamee can't have any in app purchases.
-* 4 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
+Gamee is the HTML5 based platform that offers immediate game experimence. Players can reach many games not just from Gamee application, but also directly from Telegram, Kik, Facebook messenger or from our website. And all that with almost zero load!
 
-## Application
+## Gameplay experience
 
+In most cases, each game is a short lobby where player gets score points for correct progress. Upon finishing a lobby, score is being compared to his high score and to other friends and players. Gamee platform notifies the player how well he did in the game and in case of beating his own highscore it allows him to share it with others.  
 
-### Game start
+While the players are not active, Gamee Platform notifies them with theirs friends progress and with the important games updates. Players are being compared not just per game basis, but also across all games in the platform. This brings the competition on the new level. 
 
-Game are listed in the feed and we want users able to play with just two clicks. 
+## Join the Gamee with your own game!
 
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0654.PNG)
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0648.PNG)
+Our Wiki explains step by step how to make an HTML5 game compatible with our platform. 
 
-When a player selects a game in the feed it shows the player this screen (via picture), and after tapping a button the game starts.
-
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0649.PNG)
-
-### Tutorial
-
-There can be a tutorial showing player how to control the game.
-
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0650.PNG)
-
-### Score
-
-It's displayed with our UI on top of the screen. So there is no need to show score to a player in any other way.
-
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0651.PNG)
-
-### Pause
-
-If you hit the pause button, the game stops. You can then go to the settings (three dots) and do some other actions there.
-
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0652.PNG)
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0653.PNG)
+[Continue reading Gamee Principles](https://github.com/gameeapp/gamee-js/wiki/Gamee-principles)
