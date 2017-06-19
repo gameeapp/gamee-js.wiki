@@ -15,3 +15,7 @@
 # Gamee-JS v2.1.0
 
 - Replace current buidling tool grunt with Webpack.
+- Unlock sounds for ES
+- getPlatform method
+  - call anytime
+  - returns current type of the platform
