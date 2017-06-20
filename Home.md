@@ -1,6 +1,6 @@
 ## Overview
  
-Gamee is the HTML5 based platform that offers immediate game experience. Players can access many games not just from the Gamee application, but also directly from Telegram, Kik, Facebook messenger or via webfrom our website. And all that with almost zero load!
+Gamee is the HTML5 based platform that offers immediate game experience. Players can access many games not just from the Gamee application, but also directly from Telegram, Kik, Facebook messenger or via web. And all that with almost zero load!
  
 ## Gameplay experience
  
@@ -32,7 +32,7 @@ Every single developer will be interested on this. We should provide at least so
  
 ## Join Gamee with your own game!
  
-Find out how easy it is to publish games with us! You may try to connect a standalonestanding game or an entirely new one. Connecting itcan be done without any registration or assistance. But **to publish the game you must ask for access** to our internal administration. This wiki explains step by step how to make an HTML5 game compatible with our platform. 
+Find out how easy it is to publish games with us! You may try to connect an already existing game or an entirely new one. Connecting itcan be done without any registration or assistance. But **to publish the game you must ask for access** to our internal administration. This wiki explains step by step how to make an HTML5 game compatible with our platform. 
  
 To get access, send an email ```TO-DO email```. 
  
