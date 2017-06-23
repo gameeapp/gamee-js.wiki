@@ -1,5 +1,5 @@
 1. [Overview](https://github.com/gameeapp/gamee-js/wiki)
-1. [Gamee principles](gamee-platform)
+1. [Gamee principles](gamee-principles)
 2. [Connect game in 5 steps](connect-game-in-5-steps)
 3. [All features](all-features)
 3. [Testing games & samples](testing-games-&-samples)
