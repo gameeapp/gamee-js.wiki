@@ -1,5 +1,5 @@
 1. [Overview](https://github.com/gameeapp/gamee-js/wiki)
-2. [Gamee principles](gamee-principles)
+2. [Gamee Principles](gamee-principles)
 3. [Testing games](testing-games)
 4. [API](basic-usage)
    * [Basic usage](basic-usage)
