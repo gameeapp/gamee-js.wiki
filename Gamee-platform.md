@@ -1,42 +1,86 @@
-## Gamee Game Principles
+## Basic Game Principles & Conditions
 
-* No in-game menu. Players go directly to the game and our native UI guides them through the whole process.
-* We prefer games that are language independent. Try not to use any text if possible.
-* No adult content. Gamee games has no age minimum so the content must be appropriate for all ages.
-* Playable on iOS, Android and web. Since the games are coded in HTML 5 / Javascript it has to work on every mentioned platform.
-* Our default control system is portrait fullscreen. It's also possible to use some of our predefined controllers (link to the controllers section).
-* Games on gamee can't have any in app purchases.
-* 4 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
+* **No intro in-game menu**. Players go directly to the game and our native UI guides them through the whole process.
+* We prefer games that are **language independent**. Try not to use any text if possible.
+* **No adult content**. Games have no age minimum so the content must be appropriate for all ages.
+* Playable on iOS, Android and web. Since the games are coded in **HTML5 and Javascript** it has to work on every mentioned platform.
+* Our default control system is **portrait fullscreen**. It's also possible to use some of our predefined controllers (https://github.com/EntityB/gamee-doc-dev/wiki/controllers).
+* Games can't have any in app purchases.
+* 5 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
+* Scoring has to be connected to our framework. Otherwise the game wouldn't be visible in our leaderboards.
 
-## Application
 
 
-### Game start
+## Assets
 
-Game are listed in the feed and we want users able to play with just two clicks. 
+To add your game to Gamee, you need to provide us with a few additional assets. Please follow our guidelines while making them.
 
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0654.PNG)
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0648.PNG)
 
-When a player selects a game in the feed it shows the player this screen (via picture), and after tapping a button the game starts.
+### Gamee App
 
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0649.PNG)
+**Cover** (640x640px)
 
-### Tutorial
+Main visual representation of the game. It should include its name and some clue on it's theme.
 
-There can be a tutorial showing player how to control the game.
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Cover%20Image.png?raw=true)
 
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0650.PNG)
 
-### Score
+**Social Picture** (600x315px)
 
-It's displayed with our UI on top of the screen. So there is no need to show score to a player in any other way.
+Is a games preview on social networks and Kik messenger. It has to include play button and Gamee logo.
 
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0651.PNG)
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Social%20Share%20Image.png?raw=true)
 
-### Pause
 
-If you hit the pause button, the game stops. You can then go to the settings (three dots) and do some other actions there.
 
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0652.PNG)
-![](https://raw.githubusercontent.com/EntityB/gamee-doc-dev/master/assets/IMG_0653.PNG)
+### Telegram + Kik
+
+If you want your game to appear on Telegram and Kik messengers, you have to include following assets.
+
+**Telegram Cover** (640x360px)
+
+In-game screen with Gamee logo.
+
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx-tel.jpg?raw=true)
+
+**Gif** (640x360px)
+
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx.gif?raw=true)
+
+
+
+## Bonus Features
+ 
+These features are optional but will make your game more engaging and attract more players.
+ 
+
+### Save State
+ 
+Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
+
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Save%20State.png?raw=true)
+
+
+### Replay and Ghost Mode
+ 
+If your game supports replays, players can watch how others played and comment on it. Player shares it with a high score. After that, it's visible in the feed. Other players can access replay in the feed and watch a gameplay of their friends.
+
+Ghost mode is extra feature that enables your game to save level configuration and allow others to enter it while playing versus a "ghost" from the original gameplay. Imagine that your players could play against their favorite youtuber!
+
+
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Replays%20and%20Ghost%20mode.png?raw=true)
+
+
+This feature supports youtubers and other influencers and gives them space to create more interesting content for their followers inside your game.
+
+**Which games are suitable for replays and ghost mode?**
+
+With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
+
+
+
+### Avatars and Scores
+ 
+It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
+
+![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Avatars%20in%20games.png?raw=true)
