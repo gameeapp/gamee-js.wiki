@@ -4,7 +4,7 @@
 * We prefer games that are **language independent**. Try not to use any text if possible.
 * **No adult content**. Games have no age minimum so the content must be appropriate for all ages.
 * Playable on iOS, Android and web. Since the games are coded in **HTML5 and Javascript** it has to work on every mentioned platform.
-* Our default control system is **portrait fullscreen**. It's also possible to use some of our predefined controllers (https://github.com/EntityB/gamee-doc-dev/wiki/controllers).
+* Our default control system is **portrait fullscreen**. It's also possible to use some of our predefined controllers (https://github.com/gameeapp/gamee-js/wiki/controllers).
 * Games can't have any in app purchases.
 * 5 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
 * Scoring has to be connected to our framework. Otherwise the game wouldn't be visible in our leaderboards.
