@@ -12,10 +12,14 @@
 - Bugfix
   - Callbacks should return errors
 
-# Gamee-JS v2.1.0
+# Gamee-JS v2.0.1
 
-- Replace current buidling tool grunt with Webpack.
-- Unlock sounds for ES
+- Replace current buidling tool grunt with Webpack
 - getPlatform method
   - call anytime
   - returns current type of the platform
+
+# Gamee-JS v2.X.X
+
+- Unlock sounds for ES
+
