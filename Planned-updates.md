@@ -22,4 +22,6 @@
 # Gamee-JS v2.X.X
 
 - Unlock sounds for ES
-
+- getServerTime method
+  - should return server time
+  - useful for ingame timebased mechanics
