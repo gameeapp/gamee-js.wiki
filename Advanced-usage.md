@@ -113,8 +113,10 @@ In addition, gameOver can send data that could be used later to run the game in 
 
 ```javascript
 var storeData = {
-    data: "{"life":50,"level":10}", // your data here, can be stringified json
-    variant: "0.58366025891155" // optional property, useful for games with random levels, can contain seed for example
+    // your data here, can be stringified json for example
+    data: JSON.stringify({"life":50,"level":10}),
+    // optional property, useful for games with random levels, should contain seed
+    variant: "0.58366025891155"
 };
 
 gamee.gameOver(storeData, function(error) {
