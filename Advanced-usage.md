@@ -74,6 +74,8 @@ gamee.gameSave("Data you want to save");
 
 **Complete usage**
 
+If ```opt_share``` param is true, platform will trigger screen asking player to share the progress with his actual score. The game must be paused during this process. The game continues when it receives a resume message. 
+
 ```javascript
 var dataToSave = { 
     life: 95,
