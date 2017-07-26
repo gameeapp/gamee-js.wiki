@@ -107,16 +107,17 @@ gamee.requestSocial(function(error, data) {
 ***
 
 ### <a name="gameegameover-adv"></a>gamee.gameOver
-In addition, gameOver might send data that might be later used for replay or for ghost mode. 
+In addition, gameOver can send data that could be used later to run the game in the replay mode or in the ghost mode. Same data are used for both modes. 
 
 **Complete usage**
 
 ```javascript
-var replayData = {};
+var storeData = {
+    data: "{"life":50,"level":10}", // your data here, can be stringified json
+    variant: "0.58366025891155" // optional property, useful for games with random levels, can contain seed for example
+};
 
-... // assign something to replay data
-
-gamee.gameOver(replayData, function(error) {
+gamee.gameOver(storeData, function(error) {
     if(error !== null)
         throw error;
 });
