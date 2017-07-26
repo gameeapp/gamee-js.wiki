@@ -54,7 +54,7 @@ gamee.updateScore(10, true, function(error) {
 ***
 
 ### gamee.gameLoadingProgress
-This currently works only with Facebook. Report the progress of initial resource loading.  
+This currently works only with Facebook. Report the progress of initial resource loading. Using this method on other platform then Facebook does nothing. 
 
 **Complete usage**
 
