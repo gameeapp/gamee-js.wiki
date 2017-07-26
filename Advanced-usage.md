@@ -39,7 +39,7 @@ gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
 ***
 
 ### <a name="gameeupdatescore-adv"></a>gamee.updateScore
-`updateScore` can be used to send ghost score
+`updateScore` can be used to send ghost score. Then score of the ghost is updated instead of score of the player. This signature can be called only in game with active ghost mode. 
 
 **Passing ghost score**
 
