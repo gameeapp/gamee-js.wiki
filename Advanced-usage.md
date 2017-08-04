@@ -11,12 +11,12 @@ Gamee framework provides also other functionalities that might be helpful. Using
 ***
 
 ### <a name="gameegameinit-adv"></a>gamee.gameInit
-In advance gameInit might pass gameCapabilities array which might contain "saveState", "replay", "ghostMode" and "social". 
+In advance gameInit might pass gameCapabilities array which might contain "saveState", "replay", "ghostMode" and "socialData". 
 
 **Passing capabilities example**
     
 ```javascript
-var capabilities = ["saveState", "replay", "ghostMode", "social"];
+var capabilities = ["saveState", "replay", "ghostMode", "socialData"];
 
 // signature: controller, controllerOptions, gameCapabilities, callback
 gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
@@ -29,7 +29,7 @@ gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
     // based on game capabilities, you will obtain additional data
     var saveState = data.saveState;  // contains data you previously saved
     var replayData = data.replayData;
-    var ghostData = data.replayData;
+    var ghostData = data.ghostData;
     var socialData = data.socialData;
 
 ... // your code that should make game ready
