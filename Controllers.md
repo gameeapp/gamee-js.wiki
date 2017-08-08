@@ -1,4 +1,4 @@
-Use one of following controllers. 
+Use one of the following controllers. 
 
 * [OneButton](#onebutton)
 * [TwoButtons](#twobuttons)
