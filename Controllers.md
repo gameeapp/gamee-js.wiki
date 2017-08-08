@@ -16,6 +16,12 @@ Use one of following controllers.
 
 ***
 
+### Controllers preview
+
+![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/wiki-conttrollers.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/wiki-conttrollers.jpg?raw=true)
+
+***
+
 ### OneButton
 Controller with only one button. 
 Binded to spacebar on web. 
