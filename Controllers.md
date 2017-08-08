@@ -1,4 +1,4 @@
-Use one of the following controllers. 
+You can use only one of the following controllers:
 
 * [OneButton](#onebutton)
 * [TwoButtons](#twobuttons)
@@ -16,61 +16,53 @@ Use one of the following controllers.
 
 ***
 
-### Controllers preview
-
-![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/wiki-conttrollers.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/wiki-conttrollers.jpg?raw=true)
-
-***
+![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true)
 
 ### OneButton
 Controller with only one button. 
-Binded to spacebar on web. 
-
-***
-
-### TwoButtons
-Controller with two buttons.
-Binded to left and right arrow on web. 
-
-***
+Binded to the spacebar on web. 
 
 ### TwoActionButtons
-Controller with two action buttons (A,B). 
-Binded to left and right arrow on web. 
+Controller with two action buttons (without symbol). 
+Binded to the left and right arrow on web. 
+
+### TwoButtons
+Controller with two arrow buttons (arrow symbol).
+Binded to the left and right arrow on web. 
 
 ***
 
-### TwoArrowsTwoButtons
-
-***
+![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true)
 
 ### TwoArrowsOneButton
-Controller with two arrows and one action button
-***
+Controller with two arrows and one action button. 
 
-### FourArrows
-Controller with four arrow buttons.
-Binded to arrows on web.
-
-***
+### TwoArrowsTwoButtons
+Controller with two arrows and two action buttons.
 
 ### FourButtons
-Controller with four buttons. 
-Binded to up, left and right arrow and spacebar on web. 
+Controller with three arrows and one action button. 
+Binded to the up, left and right arrow and spacebar on web. 
 
 ***
+
+![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-3.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-3.jpg?raw=true)
+
+### FourArrows
+Controller with four arrows.
+Binded to the arrows on web.
 
 ### FiveButtons
-Controller with five buttons.
-Binded to arrows and spacebar on web. 
-
-***
+Controller with four arrows and one action button.
+Binded to the arrows and spacebar on web. 
 
 ### SixButtons
-Controller with six buttons. 
-Binded to arrows, spacebar and ctrl on web. 
+Controller with four arrows and two action buttons.
+Binded to the arrows, spacebar and ctrl on web. 
 
 ***
+
+![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-4.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-4.jpg?raw=true)
 
 ### Joystick
 JoystickController emits `change` event, after the position of the joystick is changed. 
@@ -94,8 +86,6 @@ gamee.gameInit("Joystick", {}, capabilities, function(error, data) {
 });
 ```
 
-***
-
 ### JoystickWithButton
 JoystickButtonController is a `JoystickController` with one button.
 
@@ -118,8 +108,6 @@ gamee.gameInit("JoystickWithButton", {}, capabilities, function(error, data) {
 });
 ```
 
-***
-
 ### Slider
 
 ```javascript
@@ -135,7 +123,12 @@ gamee.gameInit("Slider", {}, capabilities, function(error, data) {
 
 ***
 
-### Touch
+![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-5.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-5.jpg?raw=true)
+
+### Touch (DEPRECATED)
+
+> Touch is deprecated, use Fullscreen controller instead. 
+
 This controller has no buttons. Instead it has a touchpad which triggers *touchstart*, *touchend*, *touchmove*, *touchcancel*, *touchend* events (similar to [Touch event types](https://developer.mozilla.org/en-US/docs/Web/API/TouchEvent#Touch_event_types))
 
 The position of the touch is in the `data.position` argument as a *x* and *y* with the values between [0, 0] for the left top corner and [1, 1] for the bottom right corner ([0.5, 0.5] is the center).
@@ -156,8 +149,6 @@ gamee.gameInit("Touch", {}, capabilities, function(error, data) {
 ... // your code that should make game ready
 });
 ```
-
-***
 
 ### FullScreen
 Full screen controller is different from others. It doesn't show any controll elements and game runs in full screen mode instead of 640x640 window. 
