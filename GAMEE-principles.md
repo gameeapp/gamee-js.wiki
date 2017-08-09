@@ -13,10 +13,10 @@
 
 ## Assets
 
-To add your game to Gamee, you need to provide us with a few additional assets. Please follow our guidelines while making them.
+To add your game to GAMEE, you need to provide us with a few additional assets. Please follow our guidelines while making them.
 
 
-### Gamee App
+### GAMEE App
 
 **Cover** (640x640px)
 
@@ -27,7 +27,7 @@ Main visual representation of the game. It should include its name and some clue
 
 **Social Picture** (600x315px)
 
-Is a games preview on social networks and Kik messenger. It has to include play button and Gamee logo.
+Is a games preview on social networks and Kik messenger. It has to include play button and GAMEE logo.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Social%20Share%20Image.png?raw=true)
 
@@ -39,7 +39,7 @@ If you want your game to appear on Telegram and Kik messengers, you have to incl
 
 **Telegram Cover** (640x360px)
 
-In-game screen with Gamee logo.
+In-game screen with GAMEE logo.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx-tel.jpg?raw=true)
 
