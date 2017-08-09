@@ -1,4 +1,4 @@
-Each working game must call basic functions at some point. Also it must implement event listeners on `gamee.emitter` object. 
+In this section you'll find the API Reference for the gamee-js framework. If you're starting a new game, we recommend always using our latest version of the gamee-js. 
 
 * [gamee.gameInit](#gameegameinit)
 * [gamee.gameReady](#gameegameready)
