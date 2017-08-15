@@ -84,12 +84,55 @@ gamee.emitter.addEventListener("start", function(event) {
     // create a new game session here
     // ... and maybe toss the current one
 
+   event.detail.callback();
 }); 
 ```
 
-It is strongly recommended to handle the game session as singleton pattern. Each time `start` event occurs the current game session should be ended and new one must start within the shortest possible time. 
+It is strongly recommended to handle the game session as a singleton pattern. Each time `start` event occurs the current game session should be ended and new one must start within the shortest possible time. Once game reacts it should call the callback. The callback is an `event.detail` property. 
 
 [More about the gamee.emitter](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameeemitter)
 
-### During the life time
+### Gameplay
+
+During the gameplay the game is supposed to increase the player score. Game will achieve that by using the `updateScore` method. 
+
+```javascript
+gamee.updateScore(10); // set score to 10
+```
+
+Only unsigned integers are allowed. Increasing the score should happen every time score changes in the game. 
+
+[More about the updateScore method](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameeupdatescore)
+
+During the gameplay player might wish to pause the game or turn the sound off or on. Both things are doable from the platform. Game is supposed to listen to the events and react as fast as possible. Once game reacts it should call the callback. The callback is an `event.detail` property. Callback will notify the platform it was done properly. 
+
+```javascript
+gamee.emitter.addEventListener("pause", function(event) {
+   // your code to pause the game
+
+   event.detail.callback();
+}); 
+
+gamee.emitter.addEventListener("resume", function(event) {
+   // your code to resume the game
+
+   event.detail.callback();
+});
+
+gamee.emitter.addEventListener("mute", function(event) {
+   // your code to make game silent
+
+   event.detail.callback();
+});
+
+gamee.emitter.addEventListener("unmute", function(event) {
+   // your code to make game produce sound again
+
+   event.detail.callback();
+});
+```
+
+[More about the gamee.emitter](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameeemitter)
+
+### Complete the circle
 
