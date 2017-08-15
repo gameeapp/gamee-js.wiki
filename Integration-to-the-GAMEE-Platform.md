@@ -5,10 +5,12 @@ Implementation of these featuers is mandatory. Everything else is optional.
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/life-cycle.jpg?raw=true)
 
-1. Player selects the game from GAMEE app (or starts the game from web|bot)
-2. Game data are being downloaded with visible percentual progress. 
-3. Your `index.html` file is executed. GAMEE Platform waits for the signal to continue. During this process, your game can execute scripts and prepare for running. 
-4. GAMEE Platform received the signal from the game, that is ready to run the game lobby, showing the play button to the player. 
-5. Once player hits the button, GAMEE Platform will send the start signal to the game, that the lobby should start, and removes the overlay. The game should start. There is still the top bar which belongs to the GAMEE Platform and can't be controlled from the game. 
-6. Player can trigger the pause using GAMEE Platform buttons. If the pause is triggered GAMEE Platform sends the signal to the game and shows the overlay. Game should pause the lobby immidiately. Player can navigate in the overlay to mute/unmute the sound and GAMEE Platform sends mute/unmute signal to the game. Player can navigate to resume button and then GAMEE Platform sends resume signal to the game and removes the overlay. 
-7. After player loses in the game lobby, game sends the GAMEE Platform game over signal and then it should wait. GAMEE Platform shows the overlay with the replay button. If the player hits the replay button, GAMEE Platform sends the start signal to the game and process continues with step 5. 
+1. Player selects the game from GAMEE app (or starts the game from web|bot). Player will enter the game lobby. 
+2. Inside the lobby game data are being downloaded with visible percentual progress. 
+3. Once are data loaded your `index.html` file is executed. GAMEE Platform waits for the signal to continue. During this process your game can execute scripts and prepare for running. What player sees is the spinning circle now without the percentual value.  
+4. Once your scripts are ready the game should notify the GAMEE Platform with the ready signal. The platform reacts with showing the play button to the player. Clicking the button will start the game session. 
+5. Once player hits the button the GAMEE Platform notifies the game with the start signal and removes the game lobby overlay. Game should start. Interaction with the player is now in your hands. There is still a top bar which belongs to the GAMEE Platform and can't be controlled or removed. Based on the controller you chose there can also be an additional bottom part with the controller buttons. 
+During the session your game is supposed to notify the platform with score updates. New score will reveal in the top bar. 
+6. During the game session player can hit _the tripple dot_ in the right top corner. Then GAMEE Platform notifies the game with pause signal and put the overlay on the screen. Game shouldn't continue. Player can choose to go back to the game session. If he does GAMEE Platform notifies the game with resume signal. Game should continue. 
+7. During the paused session player can mute & unmute the sound. This will cause the GAMEE Platform to send the notification with mute or unmute signal. Game should mute or unmute the sound completely. 
+8. Once you want to end the game (due to player death for example) the game should notify the platform with gameover signal. The GAMEE Platform will react with showing the overlay to the player. Player is back in the game lobby where is the replay button. When the player hits the button the GAMEE Platform will notify the game with a new start signal which should be resolved as step 5. 
