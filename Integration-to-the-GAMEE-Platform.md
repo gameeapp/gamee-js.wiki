@@ -7,6 +7,7 @@ Game is uploaded to the GAMEE Platform as a zip package via private administrati
  - The package must contain gamee-js framework (latest version). Framework will guarantee the functionality on every platform that GAMEE covers. 
  - `index.html` can link to scripts, css files, images and other data files in the package. It is expected `index.html` will point to `gamee-js.min.js` too. 
  - Package size is limited to 5MB. 
+ - **Any network requests are foribidden**. Game can use packed assets and framework functionality only to get some data. 
  - Accessing to the cookies, local storage etc. is prohibited. Attempts will result in unspecified behavior on various platforms. Use the [platform features](https://github.com/gameeapp/gamee-js/wiki/advanced-usage#gameegamesave) instead. 
  - Using javascript features is limited by the webview capabilities of the platforms. Stick to the widely supported javascript functionality only.  
 
@@ -29,6 +30,66 @@ During the session your game is supposed to notify the platform with score updat
 7. During the paused session player can mute & unmute the sound. This will cause the GAMEE Platform to send the notification with mute or unmute signal. Game should mute or unmute the sound completely. 
 8. Once you want to end the game (due to player death for example) the game should notify the platform with gameover signal. The GAMEE Platform will react with showing the overlay to the player. Player is back in the game lobby where is the replay button. When the player hits the button the GAMEE Platform will notify the game with a new start signal which should be resolved as the step 5. 
 
-## The code integration
+## Code integration
 
-Gamee-js framework exposes the `gamee` object only. The most of the `gamee` object methods requires callback as one of the input arguments so it is the standart request & response mechanism. Sometimes response doesn't containt any useful information and the callback might be ommited. 
+In this section we will go step by step thru the integration with code examples. 
+
+Gamee-js framework exposes the `gamee` object. The most of the `gamee` object methods requires callback as one of the input arguments so it is the standart request & response async mechanism. Sometimes response doesn't contain any useful information and the callback might be ommited. 
+
+### Choose the setup
+
+Once the `index.html` file is executed, game developer must choose some controller the game will use and optionally some of the GAMEE capabilities. Then do the first handshake with `gameInit` method with arguments according to the chosen setup. 
+
+From the controllers the most prefered is the FullScreen controller which gives the developer full controll over the game and also more game space on the screen. For the FullScreen controller GAMEE Platform doesn't guarantee any resolution. Game must handle the resolution on its own by detecting the size of the window.
+
+From the capabilities the most prefered is the `saveState` capability, which replicates the cookie | localstorage functionality. 
+
+In the callback game will receive previously saved data and current sound setup. Till this point it is forbidden to replicate any sound. 
+
+```javascript
+var capabilities = ["saveState"];
+
+gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
+    if(error !== null)
+        throw error;
+
+    var sound = data.sound;
+
+    var saveState = data.saveState;
+
+});
+```
+
+[More about the gameInit method](https://github.com/gameeapp/gamee-js/wiki/advanced-usage#gameegameinit-adv)
+
+### Kick it!
+
+Once the game did the inital handshake it is free to call `gameReady` method which simply notifies the platform game is ready to start. 
+
+`gameReady` doesn't have any arguments except the callback which is optional. The simplest call:
+
+```javascript
+gamee.gameReady();
+```
+
+[More about the gameReady method](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameegameready)
+
+The game must be able to handle start signal from the platform **before** it calls the `gameReady`. From the moment game called `gameready` it must be able to handle the `start` event any time it occurs repeatedly. `start` event occurs when player starts the game, restart it or desires to run the game in the ghost mode or the replay mode. 
+
+Listening to the start event (events are propagated via the `emitter` property):
+
+```javascript
+gamee.emitter.addEventListener("start", function(event) {
+
+    // create a new game session here
+    // ... and maybe toss the current one
+
+}); 
+```
+
+It is strongly recommended to handle the game session as singleton pattern. Each time `start` event occurs the current game session should be ended and new one must start within the shortest possible time. 
+
+[More about the gamee.emitter](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameeemitter)
+
+### During the life time
+
