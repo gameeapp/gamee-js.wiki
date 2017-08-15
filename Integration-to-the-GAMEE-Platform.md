@@ -1,7 +1,7 @@
 Each game on the GAMEE Platform is supposed to have the specific life cycle. Gamee-js framework offers features that allows to follow it. Game developer must implement them in order to make the game work within the GAMEE Platform. 
 Implementation of these featuers is mandatory. Everything else is optional. 
 
-## Life cycle
+## The basic Life cycle
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/life-cycle.jpg?raw=true)
 
