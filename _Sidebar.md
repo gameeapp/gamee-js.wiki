@@ -1,7 +1,7 @@
 1. [Overview](https://github.com/gameeapp/gamee-js/wiki)
 2. [GAMEE Principles](gamee-principles)
 3. [Integration Guide](integration-guide)
-4. [Testing games](testing-games)
+4. [Game Testing](game-testing)
 5. [API](basic-usage)
    * [Basic usage](basic-usage)
    * [Controllers](controllers)
