@@ -1,14 +1,9 @@
 # Gamee-JS v2.0.0 (remove beta)
 
-- Big documentation update
+- Big 
   - Add "Introduction" section
   - Update platform principles
   - Update section "How to test games" and link it with emulator
-  - Add game sample
-  - Update features usage
-  - Add best practises
-  - API fixes
-  - Screen resolutions description
 - Bugfix
   - Callbacks should return errors
 
@@ -25,3 +20,8 @@
 - getServerTime method
   - should return server time
   - useful for ingame timebased mechanics
+- Documentation update
+  - Add game sample
+  - Update features usage
+  - Add best practises
+  - Screen resolutions description
