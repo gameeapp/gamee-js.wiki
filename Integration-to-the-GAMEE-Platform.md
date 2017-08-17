@@ -2,7 +2,7 @@
 
 Game is uploaded to the GAMEE Platform as a zip package via private administration system. The package must contain the `index.html` file **in the root**. 
 
-### Other rules
+### Other Rules
 
  - The package must contain gamee-js framework (latest version). Framework will guarantee the functionality on every platform that GAMEE covers. 
  - `index.html` can link to scripts, css files, images and other data files in the package. It is expected `index.html` will point to `gamee-js.min.js` too. 
@@ -16,7 +16,7 @@ Game is uploaded to the GAMEE Platform as a zip package via private administrati
 Each game on the GAMEE Platform is supposed to have the specific life cycle. Gamee-js framework offers features that allows to follow it. Game developer must implement them in order to make the game work within the GAMEE Platform. 
 Implementation of these featuers is mandatory. Everything else is optional. 
 
-### The basic Life cycle
+### The basic life cycle
 
 ![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/life-cycle.jpg?raw=true)
 
@@ -100,11 +100,11 @@ During the gameplay the game is supposed to increase the player score. Game will
 gamee.updateScore(10); // set score to 10
 ```
 
-Only unsigned integers are allowed. Increasing the score should happen every time score changes in the game. 
+Only unsigned integers are allowed. Increasing the score should happen every time the score changes in the game. 
 
 [More about the updateScore method](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameeupdatescore)
 
-During the gameplay player might wish to pause the game or turn the sound off or on. Both things are doable from the platform. Game is supposed to listen to the events and react as fast as possible. Once game reacts it should call the callback. The callback is an `event.detail` property. Callback will notify the platform it was done properly. 
+During the gameplay player might wish to pause the game or manipulate the sound. Both things are doable from the platform. Game is supposed to listen to the events and react as fast as possible. Once game reacts it should call the callback. The callback is an `event.detail` property. Callback will notify the platform it was done properly. 
 
 ```javascript
 gamee.emitter.addEventListener("pause", function(event) {
@@ -135,4 +135,17 @@ gamee.emitter.addEventListener("unmute", function(event) {
 [More about the gamee.emitter](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameeemitter)
 
 ### Complete the circle
+
+Once game session should end (for any reason), game calls the `gameOver` method. 
+
+```javascript
+gamee.gameOver();
+```
+
+`gameOver` callback argument is optional. One method is called GAMEE Platform covers the game with the overlay so the game shouldn't project any important content. In the overlay there is restart button wich will trigger new start event. 
+
+[More about the gamee.gameOver](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameegameover)
+
+At this point basic integration is complete and your game should work within the GAMEE Platform. 
+
 
