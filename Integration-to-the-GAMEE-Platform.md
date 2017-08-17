@@ -146,6 +146,6 @@ gamee.gameOver();
 
 [More about the gamee.gameOver](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameegameover)
 
-At this point basic integration is complete and your game should work within the GAMEE Platform. 
+At this point the basic integration is complete and your game should work within the GAMEE Platform. 
 
 
