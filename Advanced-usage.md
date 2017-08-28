@@ -97,11 +97,12 @@ Will get more social data about Gamee players.
 **Complete usage**
 
 ```javascript
-gamee.requestSocial(function(error, data) {
+gamee.requestSocial(function (error, data) {
     if (data && data.friends) {
         data.friends.forEach(function (friend) {
-            console.log(friend); 
+            console.log(friend);
             // { name : "playerName", avatar : "url?", highScore: 1000 }
+        }
     }
 });
 ```
