@@ -10,7 +10,7 @@ Emulator allows you to **enter any valid URL including the localhost** where you
 
 Emulator is just a simple static page with no backend. So you don't have to be concerned some of your game data could leak if you want to test something. Everything is **private** and safe. It also doesn't require to create a game package. 
 
-Emulator allows you to mockup data for rich features and play the game in other modes. 
+Emulator allows you to mockup data for rich features and play the game in other modes. If your game uses specific [capabilities in gameInit](https://github.com/gameeapp/gamee-js/wiki/advanced-usage#gameegameinit-adv) the mockup input fields are enabled. 
 
 ![Emulation](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/emulation.jpg?raw=true)
 
