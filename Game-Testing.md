@@ -20,4 +20,6 @@ In case you find any issue in the emulation or find out something you would like
 
 ## Game Samples
 
-This section is under the construction. 
+GAMEE provides sample games that you can download, test and modify on your own. This should help you to understand the features GAMEE framework and platform provides. 
+
+[Spinner Winner](https://github.com/gameeapp/sample-game-spinner-winner)
