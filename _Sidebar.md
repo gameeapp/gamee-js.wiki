@@ -4,7 +4,7 @@
    * [First Steps](first-steps)
    * [Rich Features](rich-features)
    * [Game Testing](game-testing)
-4. [API](basic-usage)
+4. [Framework API](basic-usage)
    * [Basic Usage](basic-usage)
    * [Controllers](controllers)
    * [Advanced Usage](advanced-usage)
