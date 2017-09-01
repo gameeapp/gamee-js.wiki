@@ -4,7 +4,7 @@
    * [First Steps](first-steps)
    * [Rich Features](rich-features)
    * [Game Testing](game-testing)
-   * [Game Samples](game-samples)
+   * [Sample Games](sample-games)
    * [Best Practices](best-practices)
 4. [Framework API](basic-usage)
    * [Basic Usage](basic-usage)
