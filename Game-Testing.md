@@ -17,9 +17,3 @@ Emulator allows you to mockup data for rich features and play the game in other 
 ### Emulator Issues and Releases
 
 In case you find any issue in the emulation or find out something you would like to improve, you can create an issue in emulator repository [https://github.com/gameeapp/gamee-emulator](https://github.com/gameeapp/gamee-emulator) where you can also find out details about the releases, changelogs and planned updates. 
-
-## Game Samples
-
-GAMEE provides sample games that you can download, test and modify on your own. This should help you to understand the features GAMEE framework and platform provides. 
-
-[Spinner Winner](https://github.com/gameeapp/sample-game-spinner-winner)
