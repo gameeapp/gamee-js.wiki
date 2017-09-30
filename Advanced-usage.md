@@ -29,7 +29,6 @@ gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
     // based on game capabilities, you will obtain additional data
     var saveState = data.saveState;  // contains data you previously saved
     var replayData = data.replayData;
-    var ghostData = data.ghostData;
     var socialData = data.socialData;
 
 ... // your code that should make game ready
@@ -122,7 +121,7 @@ var storeData = {
     variant: "0.58366025891155"
 };
 
-gamee.gameOver(storeData, function(error) {
+gamee.gameOver(replayData, function(error) {
     if(error !== null)
         throw error;
 });
