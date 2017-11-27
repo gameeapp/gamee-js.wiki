@@ -1,3 +1,6 @@
+This page describe the set of technical rules game must follow to be accepted on GAMEE platform. 
+It will make game to run properly and fast in every environment. 
+
 ## Follow the API states
 
 Game must reflect different states in logic way. Specifically:
