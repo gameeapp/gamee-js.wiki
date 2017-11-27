@@ -33,12 +33,45 @@ Production build must use minified source code and graphic assets must come in a
 
 JS and other HTML5 functionality must fit with GAMEE environments. 
 
-_<Will be specified>_
+> Will be specified
 
 ## Game loading time
 
+Games on GAMEE are meant to be instantly playable. Loading time and the size is crucial. 
+Loading is separated into 4 sections, downloading, first initialization, new session loading and in game loading. 
 
+### Downloading
 
-### asynchronní loading zvuku
+Downloading speed is given by the final size of the production package of the game. The maximum size of the package can 5MB. But the (uncompressed) package should be as small as possible_*_. Package can contain not more then few javascript files, few atlas files or other components, few audio files, index.html file and one or none CSS file.
+
+It is also important to choose the engine that can be compressed to minimum. If the engine eats more then half of the package something is not right. 
+
+_* Compression is not important._ 
+
+### First initialization
+
+First initialization is the time from `downloading finished` to `game calls method gamee.gameReady`. Entire engine initialization must fit in. This value is measured in emulator and **must not exceed ~2500ms**. 
+
+If game exceeds the loading time exception **can** be given for one of the reasons:
+ - We find a game to complicated to load that fast, but good enough to be on GAMEE,
+ - or you as game developer managed to limit the size of the assets significantly, but for the cost of the loading time.
+
+#### Asynchronous sound loading
+
+Due to extremly slow implementation of `decodeAudio` method on some of the target platforms, we allow to load the audio asynchronously so it doesn't slow down the loading time. 
+
+This is not just allowed but **prefered way to load audio**. 
+
+### Session loading
+
+When starting a new game or restart, you probably need to create, recreate or destroy some objects. For that you have **~250ms**. After that period you are supposed to show to player something playable that he can observe or interact with. 
+
+### In game loading
+
+In game loading is the loading that you would need to do if player needs to swich from one content to very different content so you would need to destroy and create to many objects it would stop the game for a while. 
+
+You must ask for exception with valid reasons to do that. 
+
 ## výsledky hraní nezávisle na výkonu zařízení
+
 ## lineární model score 
