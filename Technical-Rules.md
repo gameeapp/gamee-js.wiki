@@ -1,6 +1,8 @@
 This page describe the set of technical rules game must follow to be accepted on GAMEE platform. 
 It will make game to run properly and fast in every environment. 
 
+> This section is under the construction. 
+
 ## Follow the API states
 
 Game must reflect different states in logic way. Specifically:
@@ -34,6 +36,8 @@ JS and other HTML5 functionality must fit with GAMEE environments.
 _<Will be specified>_
 
 ## Game loading time
+
+
 
 ### asynchronní loading zvuku
 ## výsledky hraní nezávisle na výkonu zařízení
