@@ -18,10 +18,20 @@ Our target is to deliver **60 FPS** game on low end devices with poor hardware c
 
 > It is important to realize GAMEE is a platform running in more then 15 different enviroments. Some of them are older versions not being updated for a while. The fact that target Webview or browser supports a specific functionality doesn't imply it is performant implementation with desired precision and might cause your game to not work properly or fast enough. 
 
-## komprimace assetů grafika + zvuk
-## Javascript kompatibilní s target enviroments (bots, xwalk)
+## Compression of code, compression of assets
 
-## rychlost načítání hry
+We prefer you to work with 2 different build, development and production build. Development build should have unobstructed source code where it is possible to set debug points or come up with source map. 
+
+Production build must use minified source code and graphic assets must come in atlas. It is allowed to use more then one audio file to guarantee compatibility due to not compatible codecs on Android and iOS. Maximum size of the images in the atlas must be equal or lower the real size it will appear in the game. 
+
+## Javascript and HTML5 must be compatible
+
+JS and other HTML5 functionality must fit with GAMEE environments. 
+
+_<Will be specified>_
+
+## Game loading time
+
 ### asynchronní loading zvuku
 ## výsledky hraní nezávisle na výkonu zařízení
 ## lineární model score 
