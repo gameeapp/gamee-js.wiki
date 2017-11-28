@@ -58,7 +58,7 @@ If game exceeds the loading time exception **can** be given for one of the reaso
 
 #### Asynchronous sound loading
 
-Due to an extremely slow implementation of `decodeAudio` method on some of the target platforms, we allow loading the audio asynchronously so it doesn't slow down the loading time. 
+Due to an extremely slow implementation of `decodeAudioData` method on some of the target platforms, we allow loading the audio asynchronously so it doesn't slow down the loading time. 
 
 This is not just allowed but **preferred way to load audio**. 
 
