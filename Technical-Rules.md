@@ -78,7 +78,7 @@ Due to high variety of devices and battery saver modes, our players are often ex
 
 > Player must not be able to reach higher score due to low performance. 
 
-## Linear scoring system
+## System of linear score
 
 Our anti-cheating program is comparing the score of top players to identify cheaters. Cheaters are likely to have very different score per very different time compared to other players. In the game you should increase the score with linear rules, series of success should lead to higher score, but not extremly higher score. 
 
