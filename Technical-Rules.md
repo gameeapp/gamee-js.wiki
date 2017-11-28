@@ -1,4 +1,4 @@
-This page describe the set of technical rules game must follow to be accepted on GAMEE platform. 
+This page describes the set of technical rules game must follow to be accepted on GAMEE platform. 
 It will make game to run properly and fast in every environment. 
 
 > This section is under the construction. 
