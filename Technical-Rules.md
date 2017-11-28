@@ -72,7 +72,7 @@ In game loading is the loading that you would need to do if player needs to swic
 
 You must ask for exception with valid reasons to do that. 
 
-## Performance independent gameplay results
+## Performance independent results
 
 Due to high variety of devices and battery saver modes, our players are often exposed to low performance up to 30 FPS. Core game mechanics must not be based on the frames rendering but the delta times instead. 
 
