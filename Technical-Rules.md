@@ -72,6 +72,14 @@ In game loading is the loading that you would need to do if player needs to swic
 
 You must ask for exception with valid reasons to do that. 
 
-## výsledky hraní nezávisle na výkonu zařízení
+## Performance independent gameplay results
 
-## lineární model score 
+Due to high variety of devices and battery saver modes, our players are often exposed to low performance up to 30 FPS. Core game mechanics must not be based on the frames rendering but the delta times instead. 
+
+> Player must not be able to reach higher score due to low performance. 
+
+## Linear scoring system
+
+Our anti-cheating program is comparing the score of top players to identify cheaters. Cheaters are likely to have very different score per very different time compared to other players. In the game you should increase the score with linear rules, series of success should lead to higher score, but not extremly higher score. 
+
+> There is always one that is the best, but because of huge amount of players on our platform, there is very likely other top players are able to reach the similar achievements in the game. And similar achievements should lead to similar score. 
