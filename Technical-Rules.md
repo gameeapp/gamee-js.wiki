@@ -43,7 +43,7 @@ Loading is separated into 4 sections, downloading, first initialization, new ses
 
 ### Downloading
 
-Downloading speed is given by the final size of the production package of the game. The maximum size of the package is 5MB. But the (uncompressed) package should be as small as possible_*_. The package can contain no more than a few javascript files, a few atlas files or other components, a few audio files, an index.html file and one or none CSS file.
+Downloading speed is given by the final size of the production package of the game. The maximum size of the package is 5MB. But the (uncompressed) package should be as small as possible _*_. The package can contain no more than a few javascript files, a few atlas files or other components, a few audio files, an index.html file and one or none CSS file.
 
 It is also important to choose the engine that can be compressed to minimum. If the engine eats more than half of the package something is not right. 
 
