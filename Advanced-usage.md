@@ -121,7 +121,7 @@ var storeData = {
     variant: "0.58366025891155"
 };
 
-gamee.gameOver(replayData, function(error) {
+gamee.gameOver(storeData, function(error) {
     if(error !== null)
         throw error;
 });
