@@ -39,7 +39,7 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
     var replayData = data.replayData;
     var socialData = data.socialData;
     var platform = data.platform; // contains the platform the player is using
-    var locale = data.locale; // contains the country and the language of the player for example: "ES_US"
+    var locale = data.locale; // contains the country and the language of the player
     var gameContext = data.gameContext; // contains the context of the game it could be "normal" or "battle"
     var initData = data.initData; // json received if a player access the game through a post made with 
                                   // the "gamee.share" function
