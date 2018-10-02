@@ -8,6 +8,9 @@ Gamee framework provides also other functionalities that might be helpful. Using
 * [gamee.requestPlayer](#gameerequestplayer)
 * [gamee.requestPlayerReplay](#gameerequestplayerreplay)
 * [gamee.requestPlayerSaveState](#gameerequestplayersavestate)
+* [gamee.purchaseItem](#gameepurchaseitem)
+* [gamee.logEvent](#gameelogevent)
+* [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
 
@@ -19,7 +22,8 @@ In advance gameInit might pass gameCapabilities array which might contain "saveS
 **Passing capabilities example**
     
 ```javascript
-var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share","logEvents","rewardedAds","coins"];
+var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share",
+"logEvents","rewardedAds","coins"];
 
 // signature: controller, controllerOptions, gameCapabilities, callback
 gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
@@ -166,6 +170,97 @@ gamee.requestPlayerSaveState(usedID,function (error, data) {
         // developer should use this data according to the game
     }
 });
+```
+
+***
+
+### gamee.logEvent
+Events that the developer can store so he would be able to see statistics of the game. 
+
+**Complete usage**
+
+```javascript
+gamee.logEvent("eventName","eventValue");
+// "eventName" value should be string and the "eventValue" shouldn´t be longer than 24 characters.
+```
+
+***
+
+### gamee.loadRewardedVideo
+Function used to show video ads inside the games. 
+
+**Complete usage**
+
+```javascript
+var isVideoReady = false
+gamee.loadRewardedVideo(function(error,data){
+    if(data && data.videoLoaded){
+        isVideoReady = true // video loaded
+    }else{
+        isVideoReady = false // video not loaded
+    }
+})
+
+if(isVideoReady){
+    gamee.showRewardedVideo(function(error,data){
+	if(data && data.videoPlayed){
+            //video played
+	}else{
+	   //video not played
+	}
+    })
+}
+
+```
+
+***
+### gamee.purchaseItem
+Function used to buy and sell items inside the game with the Gamee Coins. 
+
+**Complete usage**
+
+```javascript
+function toDataURL(src, callback) {
+        
+    var image = new Image();
+    image.crossOrigin = 'Anonymous';
+
+    image.onload = function() {
+        var canvas = document.createElement('canvas');
+        var context = canvas.getContext('2d');
+        canvas.height = this.naturalHeight;
+        canvas.width = this.naturalWidth;
+        context.drawImage(this, 0, 0);
+        var dataURL = canvas.toDataURL('image/png');
+        callback(dataURL);
+    };
+
+    image.src = src;
+}
+// function used to get a base64 image with the source of a local image.
+
+toDataURL("images/localImage.png", function(dataURL) {
+
+    gamee.purchaseItem({coinsCost:50,itemName:'ball',
+    itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
+                    
+        if(data && data.purchaseStatus){
+            console.log('item bought')
+        }else{
+            console.log('item not bought')
+        }
+        // data.purchaseStatus indicates if the player bought the item or not
+        if(data.coinsLeft){
+            var coinsLeft = data.coinsLeft
+        }
+        // data.coinsLeft indicates the coins left that the player has
+    })
+    // coinsCost is the cost of the item
+    // itemName is the name of the item shown on the dialog
+    // itemImage is the base64 image
+    // developerPayLoad is an optional json structure to save with purchase
+});
+
 ```
 
 ***
