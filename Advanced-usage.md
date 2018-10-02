@@ -11,6 +11,7 @@ Gamee framework provides also other functionalities that might be helpful. Using
 * [gamee.purchaseItem](#gameepurchaseitem)
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
+* [gamee.share](#gameeshare)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
 
@@ -26,7 +27,7 @@ var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData
 "logEvents","rewardedAds","coins"];
 
 // signature: controller, controllerOptions, gameCapabilities, callback
-gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
+gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
     if(error !== null)
         throw error;
 
@@ -40,6 +41,9 @@ gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
     var platform = data.platform; // contains the platform the player is using
     var locale = data.locale; // contains the country and the language of the player for example: "ES_US"
     var gameContext = data.gameContext; // contains the context of the game it could be "normal" or "battle"
+    var initData = data.initData; // json received if a player access the game through a post made with 
+                                  // the "gamee.share" function
+
 
 ... // your code that should make game ready
 });
@@ -282,6 +286,27 @@ gamee.gameOver(replayData, function(error) {
     if(error !== null)
         throw error;
 });
+```
+
+***
+### gamee.share
+Function used to share a post on feed or battles
+
+**Complete usage**
+
+```javascript
+gamee.share({score:1000, text:"Look my Score",picture:base64, destination:"feed", initData:json},function(error,data){
+    if(data && data.shareStatus){
+        console.log("shared post successfully")
+    }else{
+        console.log("shared post failed")
+    }
+}
+// text - string it would be shown on the post as a message
+// picture - base64 image that will appear on the post
+// destination - string it could be either "feed" or "battle" 
+// initData - json data that should be used if another player access a game through that post
+
 ```
 
 ***
