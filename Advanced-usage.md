@@ -185,7 +185,8 @@ Events that the developer can store so he would be able to see statistics of the
 
 ```javascript
 gamee.logEvent("eventName","eventValue");
-// "eventName" value should be string and the "eventValue" shouldn´t be longer than 24 characters.
+// "eventName" value should be string.
+// "eventValue" shouldn´t be longer than 24 characters.
 ```
 
 ***
@@ -282,10 +283,13 @@ var replayData = {
     variant: "0.58366025891155"
 };
 
+var saveState = JSON.stringify({"score":1000})
+// you can add saveState feature also to the gamee.gameOver() function
+// so you may stop using gamee.gameSave() and just make one call to the server
 gamee.gameOver(replayData, function(error) {
     if(error !== null)
         throw error;
-});
+},saveState);
 ```
 
 ***
