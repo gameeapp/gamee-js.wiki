@@ -11,6 +11,7 @@ Gamee framework provides also other functionalities that might be helpful. Using
 * [gamee.purchaseItem](#gameepurchaseitem)
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
+* [gamee.showRewardedVideo](#gameeshowrewardedvideo)
 * [gamee.share](#gameeshare)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
@@ -181,18 +182,20 @@ gamee.requestPlayerSaveState(usedID,function (error, data) {
 ### gamee.logEvent
 Events that the developer can store so he would be able to see statistics of the game. 
 
+**Parameters**
+* _eventName_ -**string**- The name of the event
+* _eventValue_ -**string**- The value of the event, shouldn´t be longer than 24 characters.
+
 **Complete usage**
 
 ```javascript
 gamee.logEvent("eventName","eventValue");
-// "eventName" value should be string.
-// "eventValue" shouldn´t be longer than 24 characters.
 ```
 
 ***
 
 ### gamee.loadRewardedVideo
-Function used to show video ads inside the games. 
+Function used to load video ads inside the games. 
 
 **Complete usage**
 
@@ -205,6 +208,17 @@ gamee.loadRewardedVideo(function(error,data){
         isVideoReady = false // video not loaded
     }
 })
+
+```
+
+***
+
+### gamee.showRewardedVideo
+Function used to show video ads inside the games. 
+
+**Complete Usage**
+
+```javascript
 
 if(isVideoReady){
     gamee.showRewardedVideo(function(error,data){
@@ -222,50 +236,28 @@ if(isVideoReady){
 ### gamee.purchaseItem
 Function used to buy and sell items inside the game with the Gamee Coins. 
 
-**Complete usage**
+**Parameters**
+* _coinCost_ -**number**- The cost of the item.
+* _itemName_ -**string**- The name of the item.
+* _itemImage_ -**base64image**- The image of the item.
+* _developerPayload_ -**json**- Optional data to store about the purchase.
+
+**Examples**
 
 ```javascript
-function toDataURL(src, callback) {
-        
-    var image = new Image();
-    image.crossOrigin = 'Anonymous';
 
-    image.onload = function() {
-        var canvas = document.createElement('canvas');
-        var context = canvas.getContext('2d');
-        canvas.height = this.naturalHeight;
-        canvas.width = this.naturalWidth;
-        context.drawImage(this, 0, 0);
-        var dataURL = canvas.toDataURL('image/png');
-        callback(dataURL);
-    };
-
-    image.src = src;
-}
-// function used to get a base64 image with the source of a local image.
-
-toDataURL("images/localImage.png", function(dataURL) {
-
-    gamee.purchaseItem({coinsCost:50,itemName:'ball',
-    itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
-                    
-        if(data && data.purchaseStatus){
-            console.log('item bought')
-        }else{
-            console.log('item not bought')
-        }
-        // data.purchaseStatus indicates if the player bought the item or not
-        if(data.coinsLeft){
-            var coinsLeft = data.coinsLeft
-        }
-        // data.coinsLeft indicates the coins left that the player has
-    })
-    // coinsCost is the cost of the item
-    // itemName is the name of the item shown on the dialog
-    // itemImage is the base64 image
-    // developerPayLoad is an optional json structure to save with purchase
-});
-
+gamee.purchaseItem({coinsCost:50,itemName:'ball',
+itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
+                
+    if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
+        console.log('item bought')
+    }else{
+        console.log('item not bought')
+    }
+    if(data.coinsLeft){ // data.coinsLeft indicates the coins left that the player has
+        var coinsLeft = data.coinsLeft
+    }
+})
 ```
 
 ***
@@ -296,6 +288,10 @@ gamee.gameOver(replayData, function(error) {
 ### gamee.share
 Function used to share a post on feed or battles
 
+*_score_ -**number**- The score of the Player
+*_text_ -**string**- The message for the post
+*_picture_ -**base64Image**- Image for the post
+*_destination_ -**string**- It can be 
 **Complete usage**
 
 ```javascript
@@ -307,10 +303,6 @@ destination:"feed", initData:json},function(error,data){
         console.log("shared post failed")
     }
 }
-// text - string it would be shown on the post as a message
-// picture - base64 image that will appear on the post
-// destination - string it could be either "feed" or "battle" 
-// initData - json data that should be used if another player access a game through that post
 
 ```
 
