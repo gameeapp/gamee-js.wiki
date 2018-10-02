@@ -299,7 +299,8 @@ Function used to share a post on feed or battles
 **Complete usage**
 
 ```javascript
-gamee.share({score:1000, text:"Look my Score",picture:base64, destination:"feed", initData:json},function(error,data){
+gamee.share({score:1000, text:"Look my Score",picture:base64, 
+destination:"feed", initData:json},function(error,data){
     if(data && data.shareStatus){
         console.log("shared post successfully")
     }else{
