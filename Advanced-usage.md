@@ -5,18 +5,21 @@ Gamee framework provides also other functionalities that might be helpful. Using
 * [gamee.gameLoadingProgress](#gameegameloadingprogress)
 * [gamee.gameSave](#gameegamesave)
 * [gamee.requestSocial](#gameerequestsocial)
+* [gamee.requestPlayer](#gameerequestplayer)
+* [gamee.requestPlayerReplay](#gameerequestplayerreplay)
+* [gamee.requestPlayerSaveState](#gameerequestplayersavestate)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
 
 ***
 
 ### <a name="gameegameinit-adv"></a>gamee.gameInit
-In advance gameInit might pass gameCapabilities array which might contain "saveState", "replay", "ghostMode" and "socialData". 
+In advance gameInit might pass gameCapabilities array which might contain "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds" and "coins". 
 
 **Passing capabilities example**
     
 ```javascript
-var capabilities = ["saveState", "replay", "ghostMode", "socialData"];
+var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share","logEvents","rewardedAds","coins"];
 
 // signature: controller, controllerOptions, gameCapabilities, callback
 gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
@@ -30,6 +33,9 @@ gamee.gameInit("OneButton", {}, capabilities, function(error, data) {
     var saveState = data.saveState;  // contains data you previously saved
     var replayData = data.replayData;
     var socialData = data.socialData;
+    var platform = data.platform; // contains the platform the player is using
+    var locale = data.locale; // contains the country and the language of the player for example: "ES_US"
+    var gameContext = data.gameContext; // contains the context of the game it could be "normal" or "battle"
 
 ... // your code that should make game ready
 });
@@ -102,6 +108,62 @@ gamee.requestSocial(function (error, data) {
             console.log(friend);
             // { name : "playerName", avatar : "url?", highScore: 1000 }
         }
+    }
+
+    if (data && data.socialData && data.socialData.player) {
+        console.log(data.socialData.player)
+        // {name:"playerName", highScore:1000, avatar:url, userID: 123456, coins:1000}
+    }
+});
+```
+
+***
+
+### gamee.requestPlayer
+Will get information about the player only. 
+
+**Complete usage**
+
+```javascript
+gamee.requestPlayer(function (error, data) {
+
+    if (data && data.player) {
+        console.log(data.player)
+        // {name:"playerName", highScore:1000, avatar:url, userID: 123456, coins:1000}
+    }
+});
+```
+
+***
+
+### gamee.requestPlayerReplay
+Will get information for Replay Mode, you need to add the "userID" for the player you want to get the replay data. 
+
+**Complete usage**
+
+```javascript
+gamee.requestPlayerReplay(usedID,function (error, data) {
+
+    if (data && data.replayData) {
+        var replayData = data.replayData
+        // developer should use this data according to the game
+    }
+});
+```
+
+***
+
+### gamee.requestPlayerSaveState
+Will get information for Save State, you need to add the "userID" for the player you want to get the save state data. 
+
+**Complete usage**
+
+```javascript
+gamee.requestPlayerSaveState(usedID,function (error, data) {
+
+    if (data && data.replayData) {
+        var replayData = data.saveState
+        // developer should use this data according to the game
     }
 });
 ```
