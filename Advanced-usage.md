@@ -297,10 +297,10 @@ Function used to share a post on feed or battles
 
 **Parameters**
 
-* _score_ -**number**- The score of the Player
-* _text_ -**string**- The message for the post
-* _picture_ -**base64Image**- Image for the post
-* _destination_ -**string**- It can be 'feed' or 'battle'
+* _score_ -**number**- The score of the Player.
+* _text_ -**string**- The message for the post.
+* _picture_ -**base64Image**- Image for the post. The image should be in format 4:3 (640x480px), 1:1 (640x640), or 3:4 (640x852). Maximum size is 150 kB.
+* _destination_ -**string**- It can be 'feed' or 'battle', it will indicate whrere the post is going to be published.
 * _initData_ -**json**- (Optional) Data saved it to use it on the post for other players.
 
 **Complete usage**
