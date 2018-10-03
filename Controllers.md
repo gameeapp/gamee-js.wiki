@@ -50,7 +50,6 @@ Binded to the left and right arrow on web.
 ![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true)
 
 
-***
 
 ### TwoArrowsOneButton (DEPRECATED)
 Controller with two arrows and one action button. 
