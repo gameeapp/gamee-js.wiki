@@ -11,7 +11,7 @@ You can use only one of the following controllers:
 * [FiveButtons](#fivebuttons (DEPRECATED))
 * [SixButtons](#sixbuttons (DEPRECATED))
 * [Joystick](#joystick (DEPRECATED))
-* [JoystickWithButton](#joystickwithbutton (DEPRECATED)))
+* [JoystickWithButton](#joystickwithbutton (DEPRECATED))
 * [Touch](#touch (DEPRECATED))
 
 
