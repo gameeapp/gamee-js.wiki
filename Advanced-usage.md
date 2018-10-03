@@ -148,7 +148,9 @@ gamee.requestPlayer(function (error, data) {
 ### gamee.requestPlayerReplay
 Will get information for Replay Mode.
 
-* _userID_ -**number**- The unique ID for the player you want to get the replay data. 
+**Parameters**
+
+* _userID_ -**number**- The unique ID of the player you want to get the Replay Data. 
 
 **Complete usage**
 
@@ -166,6 +168,8 @@ gamee.requestPlayerReplay(usedID,function (error, data) {
 
 ### gamee.requestPlayerSaveState
 Will get information for Save State. 
+
+**Parameters**
 
 * _userID_ -**number**- The unique ID of the player you want to get the Save State. 
 
@@ -241,12 +245,13 @@ if(isVideoReady){
 Function used to buy and sell items inside the game with the Gamee Coins. 
 
 **Parameters**
+
 * _coinCost_ -**number**- The cost of the item.
 * _itemName_ -**string**- The name of the item.
 * _itemImage_ -**base64Image**- The image of the item.
 * _developerPayload_ -**json**- Optional data to store about the purchase.
 
-**Examples**
+**Complete Usage**
 
 ```javascript
 
@@ -269,6 +274,11 @@ itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
 ### <a name="gameegameover-adv"></a>gamee.gameOver
 In addition, gameOver can send data that could be used later to run the game in the replay mode or in the ghost mode. Same data are used for both modes, to reflex that it is possible to pass also saveState.
 
+**Parameters**
+
+* _replayData_ -**json**- Data to use on replay mode or ghost mode.
+* _saveState_ -**json**- Data to use in the game.
+
 **Complete usage**
 
 ```javascript
@@ -279,18 +289,23 @@ var replayData = {
     variant: "0.58366025891155"
 };
 
-var saveState = JSON.stringify({"score":1000})
-// you can add saveState feature also to the gamee.gameOver() function
-// so you may stop using gamee.gameSave() and just make one call to the server
 gamee.gameOver(replayData, function(error) {
     if(error !== null)
         throw error;
-},saveState);
+});
+
+var saveState = JSON.stringify({"score":1000})
+// you can add saveState feature also to the gamee.gameOver() function
+// so you may stop using gamee.gameSave() and just make one call to the server
+
+gamee.gameOver(null, null, saveState)
 ```
 
 ***
 ### gamee.share
 Function used to share a post on feed or battles
+
+**Parameters**
 
 * _score_ -**number**- The score of the Player
 * _text_ -**string**- The message for the post
