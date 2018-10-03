@@ -34,13 +34,29 @@ Binded to the left and right arrow on web.
 
 ![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true)
 
-### TwoArrowsOneButton
+### FullScreen
+Full screen controller is different from others. It doesn't show any controll elements and game runs in full screen mode instead of 640x640 window. 
+Controller doesn't provide any events. 
+
+```javascript
+gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
+    if(error !== null)
+        throw error;
+        
+    console.log(data.controller); // null
+
+});
+```
+
+***
+
+### TwoArrowsOneButton (DEPRECATED)
 Controller with two arrows and one action button. 
 
-### TwoArrowsTwoButtons
+### TwoArrowsTwoButtons (DEPRECATED)
 Controller with two arrows and two action buttons.
 
-### FourButtons
+### FourButtons (DEPRECATED)
 Controller with three arrows and one action button. 
 Binded to the up, left and right arrow and spacebar on web. 
 
@@ -48,15 +64,15 @@ Binded to the up, left and right arrow and spacebar on web.
 
 ![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-3.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-3.jpg?raw=true)
 
-### FourArrows
+### FourArrows (DEPRECATED)
 Controller with four arrows.
 Binded to the arrows on web.
 
-### FiveButtons
+### FiveButtons (DEPRECATED)
 Controller with four arrows and one action button.
 Binded to the arrows and spacebar on web. 
 
-### SixButtons
+### SixButtons (DEPRECATED)
 Controller with four arrows and two action buttons.
 Binded to the arrows, spacebar and ctrl on web. 
 
@@ -64,7 +80,7 @@ Binded to the arrows, spacebar and ctrl on web.
 
 ![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-4.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-4.jpg?raw=true)
 
-### Joystick
+### Joystick (DEPRECATED)
 JoystickController emits `change` event, after the position of the joystick is changed. 
 
 The position of the joystick is in the property `x` and `y`. The position on axis is between <-1, 1> (for x -1 is max left position, 1 max right position). [0.0, 0.0] is the center.
@@ -86,7 +102,7 @@ gamee.gameInit("Joystick", {}, capabilities, function(error, data) {
 });
 ```
 
-### JoystickWithButton
+### JoystickWithButton (DEPRECATED)
 JoystickButtonController is a `JoystickController` with one button.
 
 ```javascript
@@ -147,19 +163,5 @@ gamee.gameInit("Touch", {}, capabilities, function(error, data) {
     });
 
 ... // your code that should make game ready
-});
-```
-
-### FullScreen
-Full screen controller is different from others. It doesn't show any controll elements and game runs in full screen mode instead of 640x640 window. 
-Controller doesn't provide any events. 
-
-```javascript
-gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
-    if(error !== null)
-        throw error;
-        
-    console.log(data.controller); // null
-
 });
 ```
