@@ -15,11 +15,7 @@ You can use only one of the following controllers:
 * [Touch](#touch) (DEPRECATED)
 
 
-***
-
-![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true)
-
-### FullScreen
+### FullScreen (PREFERRED)
 Full screen controller is different from others. It doesn't show any controll elements and game runs in full screen mode instead of 640x640 window. 
 Controller doesn't provide any events. 
 
@@ -29,11 +25,13 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
         throw error;
         
     console.log(data.controller); // null
-
-*** 
-
 });
 ```
+
+***
+
+![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true)
+
 
 ### OneButton
 Controller with only one button. 
