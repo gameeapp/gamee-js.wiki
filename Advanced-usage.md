@@ -2,7 +2,6 @@ Gamee framework provides also other functionalities that might be helpful. Using
 
 * [gamee.gameInit](#gameegameinit-adv)
 * [gamee.updateScore](#gameeupdatescore-adv)
-* [gamee.gameLoadingProgress](#gameegameloadingprogress)
 * [gamee.gameSave](#gameegamesave)
 * [gamee.requestSocial](#gameerequestsocial)
 * [gamee.requestPlayer](#gameerequestplayer)
@@ -67,18 +66,9 @@ gamee.updateScore(10, true, function(error) {
 
 ***
 
-### gamee.gameLoadingProgress
-This currently works only with Facebook. Report the progress of initial resource loading. Using this method on other platform then Facebook does nothing. 
-
-**Complete usage**
-
-```javascript
-gamee.gameLoadingProgress(50); // Assets are 50% loaded
-```
-
-***
-
 ### gamee.gameSave
+
+* _saveState_ -**json**- Data you want to store from the game.
 
 **Simplest usage**
 
@@ -222,7 +212,7 @@ gamee.loadRewardedVideo(function(error,data){
 ***
 
 ### gamee.showRewardedVideo
-Function used to show video ads inside the games. 
+Function used to show video ads inside the games, you should load the video first with **gamee.loadRewardedVideo**. 
 
 **Complete Usage**
 
