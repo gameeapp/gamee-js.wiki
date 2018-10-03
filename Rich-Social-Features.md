@@ -13,7 +13,7 @@ Ghost mode is extra feature that enables your game to save level configuration a
 
 This feature supports youtubers (influencers) and other influencers and gives them space to create more interesting content for their followers inside your game.
 
-Which games are suitable for replays and ghost mode?
+**Which games are suitable for replays and ghost mode?**
 With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
 
 ***
@@ -35,7 +35,9 @@ Thanks to this features the game is able to load data about my friend's characte
 ***
 
 # Usage of coins in games
-User can win G-coins on the platform (battles, level-ups. referral) - these coins can be spent in games for:
+User can win G-coins on the platform (battles, level-ups. referral). 
+
+These coins can be spent in games for:
 * Customizations
 * Starter packs
 * Possibility to create some special battle with my save state or other custom data
@@ -45,7 +47,9 @@ User can win G-coins on the platform (battles, level-ups. referral) - these coin
 ***
 
 # Rewarded ads in games
-The most effective way how we can monetize user's. Watch the ad to get something special:
+The most effective way how developers can monetize their games. 
+
+Watch the ad to get something special:
 * Upgrade
 * Customization
 * Extra life
@@ -62,7 +66,6 @@ Thanks to this method we can finally show also show info about me (as player)
 * Amount of coins
 
 
-
 ***
 
 #Battle mode (Context)
@@ -75,6 +78,7 @@ Platform is able to give info to game that it has been open in battles. Thanks t
 # Sharing/sending from games
 Developers of games are finally able to influence the reach of their games. Users on the other side can boast about their successes from games and share them with friends. 
 **User can share:**
+
 * Picture generated from the game
 * Copy
 * Custom data - which can be part of the link
