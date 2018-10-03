@@ -33,11 +33,11 @@ Is a games preview on social networks and Kik messenger. It has to include play 
 
 
 
-### Telegram + Kik
+### Web & Bots (Telegram, Viber, Messenger, Kik)
 
-If you want your game to appear on Telegram and Kik messengers, you have to include following assets.
+If you want your game to appear on [Telegram](https://telegram.me/gamee), [Viber](https://chats.viber.com/gamee/+/en) , [FB Messenger](http://m.me/gameeapp)  and Kik messenger, you have to include following assets.
 
-**Telegram Cover** (640x360px)
+**Cover** (640x360px)
 
 In-game screen with GAMEE logo.
 
