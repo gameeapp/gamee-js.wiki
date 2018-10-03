@@ -1,6 +1,6 @@
 You can use only one of the following controllers:
 
-* [FullScreen](#FullScreen) (PREFERRED)
+* [FullScreen](#FullScreen)
 * [OneButton](#onebutton) 
 * [TwoButtons](#twobuttons)
 * [TwoActionButtons](#twoactionbuttons)
