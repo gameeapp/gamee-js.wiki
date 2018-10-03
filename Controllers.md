@@ -5,7 +5,7 @@ You can use only one of the following controllers:
 * [TwoButtons](#twobuttons)
 * [TwoActionButtons](#twoactionbuttons)
 * [TwoArrowsTwoButtons](#twoarrowstwobuttons) 
-* [TwoArrowsOneButton](#TwoArrowsOneButton(DEPRECATED)) (DEPRECATED)
+* [TwoArrowsOneButton](#TwoArrowsOneButtonDEPRECATED) (DEPRECATED)
 * [FourArrows](#fourarrows) (DEPRECATED)
 * [FourButtons](#fourbuttons) (DEPRECATED)
 * [FiveButtons](#fivebuttons) (DEPRECATED)
