@@ -238,7 +238,7 @@ Function used to buy and sell items inside the game with the Gamee Coins.
 
 * _coinCost_ -**number**- The cost of the item.
 * _itemName_ -**string**- The name of the item.
-* _itemImage_ -**base64Image**- The image of the item.
+* _itemImage_ -**base64Image**- (Optional) The image of the item.
 * _developerPayload_ -**json**- (Optional) Data to store about the purchase.
 
 **Complete Usage**
