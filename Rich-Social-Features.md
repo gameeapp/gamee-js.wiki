@@ -1,4 +1,5 @@
 # Save State
+
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
 
 ![Save State](https://www.dropbox.com/s/dfdq89ra16y68y9/Save%20State.png)
@@ -6,7 +7,9 @@ Enables you to save progress of the game even after player leaves the game. This
 ***
 
 # Replay and Ghost Mode
+
 If your game supports replays, players can watch how others played and comment on it. Player shares it with a high score. After that, it's visible in the feed. Other players can access replay in the feed and watch a gameplay of their friends.
+
 Ghost mode is extra feature that enables your game to save level configuration and allow others to enter it while playing versus a "ghost" from the original gameplay. Imagine that your players could play against their favorite youtuber!
 
 ![Replay and Ghost mode](https://www.dropbox.com/s/qn2fks40x9jl8hg/Replays%20and%20Ghost%20mode.png?dl=0)
@@ -14,11 +17,13 @@ Ghost mode is extra feature that enables your game to save level configuration a
 This feature supports youtubers (influencers) and other influencers and gives them space to create more interesting content for their followers inside your game.
 
 **Which games are suitable for replays and ghost mode?**
+
 With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
 
 ***
 
 # Social data in games
+
 It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
 
 ![Social data](https://www.dropbox.com/s/l9thf0zsw2hytoz/Avatars%20in%20games.png?dl=0)
@@ -26,8 +31,11 @@ It's possible to display scores with avatars of players friends inside the game.
 ***
 
 # Friend’s save state
+
 Thanks to this features the game is able to load data about my friend's characters, progress and other special content they already unlocked in games. 
+
 **This information can be used for:**
+
 * Just info - how good are my friends, what they already have and I don't. There should work the social status effect → I want to have more than others
 * Coop mode → the character of my friend could help to me to beat the boss (for example as a power-up for rewarded ad), or I could borrow him..
 * Competition mode → I could play against the character of my friend (the character would a bot)
@@ -38,6 +46,7 @@ Thanks to this features the game is able to load data about my friend's characte
 User can win G-coins on the platform (battles, level-ups. referral). 
 
 These coins can be spent in games for:
+
 * Customizations
 * Starter packs
 * Possibility to create some special battle with my save state or other custom data
@@ -50,6 +59,7 @@ These coins can be spent in games for:
 The most effective way how developers can monetize their games. 
 
 Watch the ad to get something special:
+
 * Upgrade
 * Customization
 * Extra life
@@ -59,7 +69,8 @@ Watch the ad to get something special:
 ***
 
 # Request Player Information
-Thanks to this method we can finally show also show info about me (as player)
+Thanks to this method we can finally show also show info about me (as player):
+
 * Name
 * Profile picture
 * My score
@@ -76,7 +87,9 @@ Platform is able to give info to game that it has been open in battles. Thanks t
 ***
 
 # Sharing/sending from games
+
 Developers of games are finally able to influence the reach of their games. Users on the other side can boast about their successes from games and share them with friends. 
+
 **User can share:**
 
 * Picture generated from the game
@@ -84,6 +97,7 @@ Developers of games are finally able to influence the reach of their games. User
 * Custom data - which can be part of the link
 
 **User can share:**
+
 * Sharing of successes - achievements in games
 * Sharing of locked things to my followers
 * Extra bonuses 
@@ -93,7 +107,9 @@ Developers of games are finally able to influence the reach of their games. User
 ***
 
 # Level creator to battles
-This feature gives power to our community to create an unique content and share into battles. 
+
+This feature gives power to our community to create an unique content and share into battles:
+ 
 * Special level of the game created by user
 * Usage of players save state → so all players can play the game with my progress
 * Creator could be there ins the battle as hero 
