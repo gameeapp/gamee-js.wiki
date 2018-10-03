@@ -126,7 +126,7 @@ gamee.gameInit("JoystickWithButton", {}, capabilities, function(error, data) {
 });
 ```
 
-### Slider
+### Slider (DEPRECATED)
 
 ```javascript
 gamee.gameInit("Slider", {}, capabilities, function(error, data) {
