@@ -3,7 +3,7 @@ You can use only one of the following controllers:
 * [FullScreen](#FullScreen)
 * [OneButton](#onebutton) 
 * [TwoButtons](#twobuttons)
-* [TwoActionButtons](#twoactionbuttons)
+* [TwoActionButtons](#twoactionbuttons (DEPRECATED))
 * [TwoArrowsTwoButtons](#twoarrowstwobuttons) 
 * [TwoArrowsOneButton](#TwoArrowsOneButton)
 * [FourArrows](#fourarrows) (DEPRECATED)
