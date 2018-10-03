@@ -1,11 +1,11 @@
 You can use only one of the following controllers:
 
-* [FullScreen](#FullScreen(PREFERRED)) (PREFERRED)
+* [FullScreen](#FullScreen) (PREFERRED)
 * [OneButton](#onebutton) 
 * [TwoButtons](#twobuttons)
 * [TwoActionButtons](#twoactionbuttons)
 * [TwoArrowsTwoButtons](#twoarrowstwobuttons) 
-* [TwoArrowsOneButton](#TwoArrowsOneButtonDEPRECATED) (DEPRECATED)
+* [TwoArrowsOneButton](#TwoArrowsOneButton) (DEPRECATED)
 * [FourArrows](#fourarrows) (DEPRECATED)
 * [FourButtons](#fourbuttons) (DEPRECATED)
 * [FiveButtons](#fivebuttons) (DEPRECATED)
