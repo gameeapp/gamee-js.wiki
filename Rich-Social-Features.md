@@ -1,7 +1,7 @@
 # Save State
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
 
-![Save State](https://www.dropbox.com/s/dfdq89ra16y68y9/Save%20State.png?dl=0)
+![Save State](https://www.dropbox.com/s/dfdq89ra16y68y9/Save%20State.png)
 
 ***
 
