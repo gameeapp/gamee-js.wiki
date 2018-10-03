@@ -146,7 +146,9 @@ gamee.requestPlayer(function (error, data) {
 ***
 
 ### gamee.requestPlayerReplay
-Will get information for Replay Mode, you need to add the "userID" for the player you want to get the replay data. 
+Will get information for Replay Mode.
+
+* _userID_ -**number**- The unique ID for the player you want to get the replay data. 
 
 **Complete usage**
 
@@ -163,7 +165,9 @@ gamee.requestPlayerReplay(usedID,function (error, data) {
 ***
 
 ### gamee.requestPlayerSaveState
-Will get information for Save State, you need to add the "userID" for the player you want to get the save state data. 
+Will get information for Save State. 
+
+* _userID_ -**number**- The unique ID of the player you want to get the Save State. 
 
 **Complete usage**
 
@@ -239,7 +243,7 @@ Function used to buy and sell items inside the game with the Gamee Coins.
 **Parameters**
 * _coinCost_ -**number**- The cost of the item.
 * _itemName_ -**string**- The name of the item.
-* _itemImage_ -**base64image**- The image of the item.
+* _itemImage_ -**base64Image**- The image of the item.
 * _developerPayload_ -**json**- Optional data to store about the purchase.
 
 **Examples**
@@ -263,7 +267,7 @@ itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
 ***
 
 ### <a name="gameegameover-adv"></a>gamee.gameOver
-In addition, gameOver can send data that could be used later to run the game in the replay mode or in the ghost mode. Same data are used for both modes. 
+In addition, gameOver can send data that could be used later to run the game in the replay mode or in the ghost mode. Same data are used for both modes, to reflex that it is possible to pass also saveState.
 
 **Complete usage**
 
@@ -288,10 +292,11 @@ gamee.gameOver(replayData, function(error) {
 ### gamee.share
 Function used to share a post on feed or battles
 
-*_score_ -**number**- The score of the Player
-*_text_ -**string**- The message for the post
-*_picture_ -**base64Image**- Image for the post
-*_destination_ -**string**- It can be 
+* _score_ -**number**- The score of the Player
+* _text_ -**string**- The message for the post
+* _picture_ -**base64Image**- Image for the post
+* _destination_ -**string**- It can be 'feed' or 'battle'
+
 **Complete usage**
 
 ```javascript
