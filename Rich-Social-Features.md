@@ -1,3 +1,19 @@
+* [Savestate](#savestate)
+* [OneButton](#onebutton) 
+* [TwoButtons](#twobuttons)
+* [TwoActionButtons](#twoactionbuttons)
+* [TwoArrowsTwoButtons](#twoarrowstwobuttons) 
+* [TwoArrowsOneButton](#twoarrowsonebutton) (DEPRECATED)
+* [FourArrows](#fourarrows) (DEPRECATED)
+* [FourButtons](#fourbuttons) (DEPRECATED)
+* [FiveButtons](#fivebuttons) (DEPRECATED)
+* [SixButtons](#sixbuttons) (DEPRECATED)
+* [Joystick](#joystick) (DEPRECATED)
+* [JoystickWithButton](#joystickwithbutton) (DEPRECATED)
+* [Touch](#touch) (DEPRECATED)
+
+
+
 # Save State
 
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
