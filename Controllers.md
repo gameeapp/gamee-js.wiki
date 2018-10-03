@@ -1,10 +1,10 @@
 You can use only one of the following controllers:
 
+* [FullScreen](#fullscreen) (PREFERRED)
 * [OneButton](#onebutton) 
 * [TwoButtons](#twobuttons)
 * [TwoActionButtons](#twoactionbuttons)
 * [TwoArrowsTwoButtons](#twoarrowstwobuttons) 
-* [FullScreen](#fullscreen)
 * [TwoArrowsOneButton](#twoarrowsonebutton) (DEPRECATED)
 * [FourArrows](#fourarrows) (DEPRECATED)
 * [FourButtons](#fourbuttons) (DEPRECATED)
@@ -18,6 +18,22 @@ You can use only one of the following controllers:
 ***
 
 ![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true)
+
+### FullScreen
+Full screen controller is different from others. It doesn't show any controll elements and game runs in full screen mode instead of 640x640 window. 
+Controller doesn't provide any events. 
+
+```javascript
+gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
+    if(error !== null)
+        throw error;
+        
+    console.log(data.controller); // null
+
+*** 
+
+});
+```
 
 ### OneButton
 Controller with only one button. 
@@ -35,19 +51,6 @@ Binded to the left and right arrow on web.
 
 ![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-2.jpg?raw=true)
 
-### FullScreen
-Full screen controller is different from others. It doesn't show any controll elements and game runs in full screen mode instead of 640x640 window. 
-Controller doesn't provide any events. 
-
-```javascript
-gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
-    if(error !== null)
-        throw error;
-        
-    console.log(data.controller); // null
-
-});
-```
 
 ***
 
