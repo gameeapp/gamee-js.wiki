@@ -266,8 +266,8 @@ In addition, gameOver can send data that could be used later to run the game in 
 
 **Parameters**
 
-* _replayData_ -**json**- Data to use on replay mode or ghost mode.
-* _saveState_ -**json**- Data to use in the game.
+* _replayData_ -**json**- (Optional) Data to use on replay mode or ghost mode.
+* _saveState_ -**json**- (Optional) Data to use in the game.
 
 **Complete usage**
 
@@ -301,6 +301,7 @@ Function used to share a post on feed or battles
 * _text_ -**string**- The message for the post
 * _picture_ -**base64Image**- Image for the post
 * _destination_ -**string**- It can be 'feed' or 'battle'
+* _initData_ -**json**- (Optional) Data saved it to use it on the post for other players.
 
 **Complete usage**
 
