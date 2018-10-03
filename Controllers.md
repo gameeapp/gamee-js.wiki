@@ -6,13 +6,13 @@ You can use only one of the following controllers:
 * [TwoActionButtons](#twoactionbuttons)
 * [TwoArrowsTwoButtons](#twoarrowstwobuttons (DEPRECATED)) 
 * [TwoArrowsOneButton](#TwoArrowsOneButton (DEPRECATED))
-* [FourArrows](#fourarrows (DEPRECATED)) (DEPRECATED)
-* [FourButtons](#fourbuttons (DEPRECATED)) (DEPRECATED)
-* [FiveButtons](#fivebuttons (DEPRECATED)) (DEPRECATED)
-* [SixButtons](#sixbuttons (DEPRECATED)) (DEPRECATED)
-* [Joystick](#joystick (DEPRECATED)) (DEPRECATED)
-* [JoystickWithButton](#joystickwithbutton (DEPRECATED)) (DEPRECATED)
-* [Touch](#touch (DEPRECATED)) (DEPRECATED)
+* [FourArrows](#fourarrows (DEPRECATED))
+* [FourButtons](#fourbuttons (DEPRECATED))
+* [FiveButtons](#fivebuttons (DEPRECATED))
+* [SixButtons](#sixbuttons (DEPRECATED))
+* [Joystick](#joystick (DEPRECATED))
+* [JoystickWithButton](#joystickwithbutton (DEPRECATED)))
+* [Touch](#touch (DEPRECATED))
 
 
 
