@@ -70,6 +70,9 @@ gamee.updateScore(10, true, function(error) {
 
 * _saveState_ -**json**- Data you want to store from the game.
 
+*Requires declared capability "_saveState_" during **gamee.Init**
+
+
 **Simplest usage**
 
 ```javascript
@@ -96,7 +99,9 @@ gamee.gameSave(JSON.stringify(dataToSave), true, function(error) {
 ***
 
 ### gamee.requestSocial 
-Will get more social data about Gamee players. 
+Will get more social data about Gamee players. If the player is not logged in then the parameter **data.socialData.player** will be empty.
+
+*Requires declared capability "_socialData_" during **gamee.Init**
 
 **Complete usage**
 
@@ -267,7 +272,6 @@ In addition, gameOver can send data that could be used later to run the game in 
 **Parameters**
 
 * _replayData_ -**json**- (Optional) Data to use on replay mode or ghost mode.
-* _saveState_ -**json**- (Optional) Data to use in the game.
 
 **Complete usage**
 
@@ -283,7 +287,14 @@ gamee.gameOver(replayData, function(error) {
     if(error !== null)
         throw error;
 });
+```
+**Parameters**
 
+* _saveState_ -**json**- (Optional) Data to use in the game.
+
+**Complete Usage** 
+
+```javascript
 var saveState = JSON.stringify({"score":1000})
 // you can add saveState feature also to the gamee.gameOver() function
 // so you may stop using gamee.gameSave() and just make one call to the server
@@ -348,3 +359,6 @@ gamee.emitter.addEventListener("ghostShow", function(event) {
     event.detail.callback();
 });
 ```
+***
+
+***
