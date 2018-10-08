@@ -175,6 +175,8 @@ Will get information for Save State.
 
 * _userID_ -**number**- The unique ID of the player you want to get the Save State. 
 
+*Requires declared capability "_saveState_" during **gamee.Init**
+
 **Complete usage**
 
 ```javascript
