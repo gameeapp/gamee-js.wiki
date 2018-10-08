@@ -71,7 +71,7 @@ gamee.updateScore(10, true, function(error) {
 
 ### gamee.gameSave
 
-* _saveState_ -**json**- Data you want to store from the game.
+* _saveState_ -**string**- Data you want to store from the game.
 
 *Requires declared capability "_saveState_" during **gamee.Init**
 
@@ -311,7 +311,7 @@ You can also add saveState to the function, so you may stop using **gamee.gameSa
 
 **Parameters**
 
-* _saveState_ -**json**- (Optional) Data to use in the game.
+* _saveState_ -**string**- (Optional) Data to use in the game.
 
 **Complete Usage** 
 
