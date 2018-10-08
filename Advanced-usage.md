@@ -39,10 +39,13 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
     var replayData = data.replayData;
     var socialData = data.socialData;
     var platform = data.platform; // contains the platform the player is using
+                                  // it could be "android","ios","web","mobile_web"
     var locale = data.locale; // contains the country and the language of the player
-    var gameContext = data.gameContext; // contains the context of the game it could be "normal" or "battle"
-    var initData = data.initData; // json received if a player access the game through a post made with 
-                                  // the "gamee.share" function
+                              // for example "en_US","es_MX","pt_BZ"...
+    var gameContext = data.gameContext; // contains the context of the game it could 
+                                        // be "normal" or "battle"
+    var initData = data.initData; // json received if a player access the game through 
+                                  // a post made with the "gamee.share" function
 
 
 ... // your code that should make game ready
@@ -126,6 +129,8 @@ gamee.requestSocial(function (error, data) {
 ### gamee.requestPlayer
 Will get information about the player only. 
 
+*Requires declared capability "_playerData_" during **gamee.Init**
+
 **Complete usage**
 
 ```javascript
@@ -142,6 +147,8 @@ gamee.requestPlayer(function (error, data) {
 
 ### gamee.requestPlayerReplay
 Will get information for Replay Mode.
+
+*Requires declared capability "_replay_" during **gamee.Init**
 
 **Parameters**
 
@@ -189,6 +196,8 @@ Events that the developer can store so he would be able to see statistics of the
 * _eventName_ -**string**- The name of the event
 * _eventValue_ -**string**- The value of the event, shouldn´t be longer than 24 characters.
 
+*Requires declared capability "_logEvents_" during **gamee.Init**
+
 **Complete usage**
 
 ```javascript
@@ -199,6 +208,8 @@ gamee.logEvent("eventName","eventValue");
 
 ### gamee.loadRewardedVideo
 Function used to load video ads inside the games. 
+
+*Requires declared capability "_rewardedAds_" during **gamee.Init**
 
 **Complete usage**
 
@@ -218,6 +229,8 @@ gamee.loadRewardedVideo(function(error,data){
 
 ### gamee.showRewardedVideo
 Function used to show video ads inside the games, you should load the video first with **gamee.loadRewardedVideo**. 
+
+*Requires declared capability "_rewardedAds_" during **gamee.Init**
 
 **Complete Usage**
 
@@ -245,6 +258,8 @@ Function used to buy and sell items inside the game with the Gamee Coins.
 * _itemName_ -**string**- The name of the item.
 * _itemImage_ -**base64Image**- (Optional) The image of the item.
 * _developerPayload_ -**json**- (Optional) Data to store about the purchase.
+
+*Requires declared capability "_coins_" during **gamee.Init**
 
 **Complete Usage**
 
@@ -288,6 +303,10 @@ gamee.gameOver(replayData, function(error) {
         throw error;
 });
 ```
+
+
+You can also add saveState to the function, so you may stop using **gamee.gameSave()** and just make one call to the server
+
 **Parameters**
 
 * _saveState_ -**json**- (Optional) Data to use in the game.
@@ -296,23 +315,23 @@ gamee.gameOver(replayData, function(error) {
 
 ```javascript
 var saveState = JSON.stringify({"score":1000})
-// you can add saveState feature also to the gamee.gameOver() function
-// so you may stop using gamee.gameSave() and just make one call to the server
 
 gamee.gameOver(null, null, saveState)
 ```
 
 ***
 ### gamee.share
-Function used to share a post on feed or battles
+Function used to share a post on feed or battles, when another user opens a game from that post the developer will get the shared _initData_ during **gamee.gameInit()** .
 
 **Parameters**
 
-* _score_ -**number**- The score of the Player.
+* _score_ -**number**- (Optional) The score of the Player.
 * _text_ -**string**- The message for the post.
 * _picture_ -**base64Image**- Image for the post. The image should be in format 4:3 (640x480px), 1:1 (640x640), or 3:4 (640x852). Maximum size is 150 kB.
 * _destination_ -**string**- It can be 'feed' or 'battle', it will indicate whrere the post is going to be published.
 * _initData_ -**json**- (Optional) Data saved it to use it on the post for other players.
+
+*Requires declared capability "_share_" during **gamee.Init**
 
 **Complete usage**
 
@@ -343,6 +362,8 @@ gamee.emitter.addEventListener("start", function(event) {
     event.detail.opt_ghostMode // if true, game must start in ghostMode 
                                // (unless replay is true)
     event.detail.opt_resetState // if true, game should toss its current saveState
+    event.detail.replayData // contains the replayData of the player´s next friend
+                            // to beat.
 
     event.detail.callback();
 }); 
