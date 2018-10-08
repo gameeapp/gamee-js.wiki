@@ -183,8 +183,8 @@ Will get information for Save State.
 ```javascript
 gamee.requestPlayerSaveState(usedID,function (error, data) {
 
-    if (data && data.replayData) {
-        var replayData = data.saveState
+    if (data && data.saveState) {
+        var saveState = data.saveState
         // developer should use this data according to the game
     }
 });
