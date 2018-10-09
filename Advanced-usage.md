@@ -4,7 +4,7 @@ Gamee framework provides also other functionalities that might be helpful. Using
 * [gamee.updateScore](#gameeupdatescore-adv)
 * [gamee.gameSave](#gameegamesave)
 * [gamee.requestSocial](#gameerequestsocial)
-* [gamee.requestPlayer](#gameerequestplayer)
+* [gamee.requestPlayerData](#gameerequestplayerdata)
 * [gamee.requestPlayerReplay](#gameerequestplayerreplay)
 * [gamee.requestPlayerSaveState](#gameerequestplayersavestate)
 * [gamee.purchaseItem](#gameepurchaseitem)
@@ -126,15 +126,15 @@ gamee.requestSocial(function (error, data) {
 
 ***
 
-### gamee.requestPlayer
-Will get information about the player only. 
+### gamee.requestPlayerData
+Will get information about the current player. 
 
 *Requires declared capability "_playerData_" during **gamee.Init**
 
 **Complete usage**
 
 ```javascript
-gamee.requestPlayer(function (error, data) {
+gamee.requestPlayerData(function (error, data) {
 
     if (data && data.player) {
         console.log(data.player)
