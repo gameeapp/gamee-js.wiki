@@ -160,8 +160,8 @@ Will get information for Replay Mode.
 gamee.requestPlayerReplay(usedID,function (error, data) {
 
     if (data) {
-        var replayData = data.data
-        var variant = data.variant
+        var replayData = data.replayData.data
+        var variant = data.replayData.variant
         // developer should use this data according to the game
     }
 });
