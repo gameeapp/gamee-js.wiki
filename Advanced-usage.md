@@ -196,8 +196,8 @@ gamee.requestPlayerSaveState(usedID,function (error, data) {
 Events that the developer can store so he would be able to see statistics of the game. 
 
 **Parameters**
-* _eventName_ -**string**- The name of the event
-* _eventValue_ -**string**- The value of the event, shouldn´t be longer than 24 characters.
+* _eventName_ -**string**- The name of the event, shouldn´t be longer than 24 characters.
+* _eventValue_ -**string**- The value of the event
 
 *Requires declared capability "_logEvents_" during **gamee.Init**
 
