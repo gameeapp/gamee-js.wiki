@@ -4,7 +4,9 @@ You can use only one of the following controllers:
 * [OneButton](#onebutton) 
 * [TwoButtons](#twobuttons)
 * [TwoActionButtons](#twoactionbuttons)
+
 DEPRECATED Controllers
+
 * [TwoArrowsOneButton](#twoarrowsonebutton-deprecated) 
 * [TwoArrowsTwoButton](#twoarrowstwobuttons-deprecated)
 * [FourButtons](#fourbuttons-deprecated)
