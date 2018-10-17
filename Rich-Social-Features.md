@@ -1,18 +1,13 @@
-* [Savestate](#savestate)
-* [OneButton](#onebutton) 
-* [TwoButtons](#twobuttons)
-* [TwoActionButtons](#twoactionbuttons)
-* [TwoArrowsTwoButtons](#twoarrowstwobuttons) 
-* [TwoArrowsOneButton](#twoarrowsonebutton) (DEPRECATED)
-* [FourArrows](#fourarrows) (DEPRECATED)
-* [FourButtons](#fourbuttons) (DEPRECATED)
-* [FiveButtons](#fivebuttons) (DEPRECATED)
-* [SixButtons](#sixbuttons) (DEPRECATED)
-* [Joystick](#joystick) (DEPRECATED)
-* [JoystickWithButton](#joystickwithbutton) (DEPRECATED)
-* [Touch](#touch) (DEPRECATED)
-
-
+* [Save State](#save-state)
+* [Replay and Ghost Mode](#replay-and-ghost-mode)
+* [Social data in games](#social-data-in-games)
+* [Friend's Save State](#friends-save-state)
+* [Usage of G-coins in games](#usage-of-coins-in-games)
+* [Rewarded Ads in games](#rewarded-ads-in-games)
+* [Request Player information](#request-player-information)
+* [Battle mode - Context](
+* [Sharing/Sending of content from games](#sharingsending-from-games)
+* [Level creator to Battles](#level-creator-to-battles)
 
 # Save State
 
@@ -58,8 +53,8 @@ Thanks to this features the game is able to load data about my friend's characte
 
 ***
 
-# Usage of coins in games
-User can win G-coins on the platform (battles, level-ups. referral). 
+# Usage of G-coins in games
+G-coins is the currency of GAMEE platform. User can win G-coins on the platform (battles, level-ups. referral). 
 
 These coins can be spent in games for:
 
@@ -95,7 +90,8 @@ Thanks to this method we can finally show also show info about me (as player):
 
 ***
 
-#Battle mode (Context)
+# Battle mode (Context)
+
 Platform is able to give info to game that it has been open in battles. Thanks to this feature we're able prepare better experience more fit to battles.
 
 ![Battle Mode](https://www.dropbox.com/s/u8opdxr7eul6gpy/battle%20mode.png?dl=0)
