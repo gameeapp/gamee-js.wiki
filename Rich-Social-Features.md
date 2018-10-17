@@ -42,7 +42,7 @@ With shorter gameplay time and packed with action. That's what makes games inter
 
 It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
 
-![Social data](https://www.dropbox.com/s/l9thf0zsw2hytoz/Avatars%20in%20games.png?dl=0)
+![Social data](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/social-data.png)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameegamesave)
 
@@ -150,6 +150,6 @@ This feature gives power to our community to create an unique content and share 
 * Usage of players save state → so all players can play the game with my progress
 * Creator could be there ins the battle as hero 
 
-![Level creator](https://www.dropbox.com/s/87tsstswqu90ito/image-7.png?dl=0)
+![Level creator](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/level-creator.png)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameeshare)
