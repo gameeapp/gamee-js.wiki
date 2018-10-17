@@ -15,7 +15,7 @@ Enables you to save progress of the game even after player leaves the game. This
 
 ![Save State](https://www.dropbox.com/s/dfdq89ra16y68y9/Save%20State.png)
 
-[Documentatation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayersavestate)
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayersavestate)
 
 ***
 
@@ -33,6 +33,9 @@ This feature supports youtubers (influencers) and other influencers and gives th
 
 With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
 
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayerreplay)
+
+
 ***
 
 # Social data in games
@@ -40,6 +43,8 @@ With shorter gameplay time and packed with action. That's what makes games inter
 It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
 
 ![Social data](https://www.dropbox.com/s/l9thf0zsw2hytoz/Avatars%20in%20games.png?dl=0)
+
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameegamesave)
 
 ***
 
@@ -52,6 +57,9 @@ Thanks to this features the game is able to load data about my friend's characte
 * Just info - how good are my friends, what they already have and I don't. There should work the social status effect → I want to have more than others
 * Coop mode → the character of my friend could help to me to beat the boss (for example as a power-up for rewarded ad), or I could borrow him..
 * Competition mode → I could play against the character of my friend (the character would a bot)
+
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayersavestate)
+
 
 ***
 
@@ -66,6 +74,9 @@ These coins can be spent in games for:
 
 ![Coins](https://www.dropbox.com/s/aq0qw05ba0s5x8v/coins.jpg?dl=0)
 
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameepurchaseitem)
+
+
 ***
 
 # Rewarded ads in games
@@ -79,6 +90,9 @@ Watch the ad to get something special:
 
 ![Rewarded ads](https://www.dropbox.com/s/ha9pjcg8vp580n0/rewarded%20video.png?dl=0)
 
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameeloadrewardedvideo)
+
+
 ***
 
 # Request Player Information
@@ -90,6 +104,9 @@ Thanks to this method we can finally show also show info about me (as player):
 * Amount of coins
 
 
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayerdata)
+
+
 ***
 
 # Battle mode (Context)
@@ -97,6 +114,9 @@ Thanks to this method we can finally show also show info about me (as player):
 Platform is able to give info to game that it has been open in battles. Thanks to this feature we're able prepare better experience more fit to battles.
 
 ![Battle Mode](https://www.dropbox.com/s/u8opdxr7eul6gpy/battle%20mode.png?dl=0)
+
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameegameinit-adv)
+
 
 ***
 
@@ -118,6 +138,8 @@ Developers of games are finally able to influence the reach of their games. User
 
  ![Sharing from games](https://www.dropbox.com/s/3v5x15rx4kk8e1t/shareable%20moment%202.jpg?dl=0)
 
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameeshare)
+
 ***
 
 # Level creator to battles
@@ -129,3 +151,5 @@ This feature gives power to our community to create an unique content and share 
 * Creator could be there ins the battle as hero 
 
 ![Level creator](https://www.dropbox.com/s/87tsstswqu90ito/image-7.png?dl=0)
+
+[Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameeshare)
