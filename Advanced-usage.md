@@ -220,9 +220,11 @@ Function used to load video ads inside the games.
 var isVideoReady = false
 gamee.loadRewardedVideo(function(error,data){
     if(data && data.videoLoaded){
-        isVideoReady = true // video loaded
+        // video loaded and is ready to be shown using gamee.showRewardedVideo
+        isVideoReady = true 
     }else{
-        isVideoReady = false // video not loaded
+        // video not available
+        isVideoReady = false 
     }
 })
 
