@@ -1,4 +1,4 @@
-Gamee framework provides also other functionalities that might be helpful. Using them is optional. 
+GAMEE framework provides also other functionalities that might be helpful. Using them is optional. 
 
 * [gamee.gameInit](#gameegameinit-adv)
 * [gamee.updateScore](#gameeupdatescore-adv)
