@@ -18,7 +18,7 @@ Gamee framework provides also other functionalities that might be helpful. Using
 ***
 
 ### <a name="gameegameinit-adv"></a>gamee.gameInit
-In advance gameInit might pass gameCapabilities array which might contain "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds" and "coins". 
+In order to use some of the described functions, you must declare them first during gameInit in the gameCapabilities array. Allowed values are "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds" and "coins". 
 
 **Passing capabilities example**
     
@@ -127,7 +127,7 @@ gamee.requestSocial(function (error, data) {
 ***
 
 ### gamee.requestPlayerData
-Will get information about the current player. 
+Will get information about the current logged in player. 
 
 *Requires declared capability "_playerData_" during **gamee.Init**
 
@@ -170,7 +170,7 @@ gamee.requestPlayerReplay(usedID,function (error, data) {
 ***
 
 ### gamee.requestPlayerSaveState
-Will get information for Save State. 
+Will get save state of specific user. 
 
 **Parameters**
 
@@ -193,6 +193,7 @@ gamee.requestPlayerSaveState(usedID,function (error, data) {
 ***
 
 ### gamee.logEvent
+
 Events that the developer can store so he would be able to see statistics of the game. 
 
 **Parameters**
@@ -210,7 +211,8 @@ gamee.logEvent("eventName","eventValue");
 ***
 
 ### gamee.loadRewardedVideo
-Function used to load video ads inside the games. 
+Function used to load rewarded ads inside the game. 
+Using this function, you will know if there is any ad available and ready to be shown.
 
 *Requires declared capability "_rewardedAds_" during **gamee.Init**
 
@@ -233,7 +235,7 @@ gamee.loadRewardedVideo(function(error,data){
 ***
 
 ### gamee.showRewardedVideo
-Function used to show video ads inside the games, you should load the video first with **gamee.loadRewardedVideo**. 
+Function used to show rewarded ads inside the games, you should load the video first using **gamee.loadRewardedVideo**. 
 
 *Requires declared capability "_rewardedAds_" during **gamee.Init**
 
@@ -244,9 +246,9 @@ Function used to show video ads inside the games, you should load the video firs
 if(isVideoReady){
     gamee.showRewardedVideo(function(error,data){
 	if(data && data.videoPlayed){
-            //video played
+            //video played => user should get reward
 	}else{
-	   //video not played
+	   //video not played / skipped => user should not get reward
 	}
     })
 }
@@ -255,7 +257,7 @@ if(isVideoReady){
 
 ***
 ### gamee.purchaseItem
-Function used to buy and sell items inside the game with the Gamee Coins. 
+Function used to purchase items inside the game using GAMEE Coins. 
 
 **Parameters**
 
@@ -278,7 +280,7 @@ itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
     }else{
         console.log('item not bought')
     }
-    if(data.coinsLeft){ // data.coinsLeft indicates the coins left that the player has
+    if(data.coinsLeft){ // data.coinsLeft indicates remaining amount of coins of player
         var coinsLeft = data.coinsLeft
     }
 })
