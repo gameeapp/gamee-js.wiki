@@ -2,7 +2,7 @@
 * [Replay and Ghost Mode](#replay-and-ghost-mode)
 * [Social data in games](#social-data-in-games)
 * [Friend's Save State](#friends-save-state)
-* [Usage of G-coins in games](#usage-of-coins-in-games)
+* [Usage of G-coins in games](##usage-of-g-coins-in-games)
 * [Rewarded Ads in games](#rewarded-ads-in-games)
 * [Request Player information](#request-player-information)
 * [Battle mode - Context](#battle-mode-context)
