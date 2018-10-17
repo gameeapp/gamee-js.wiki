@@ -2,7 +2,7 @@
 2. [GAMEE Principles](gamee-principles)
 3. [Guides](first-steps)
    * [First Steps](first-steps)
-   * [Rich Social Features](rich-features)
+   * [Rich Social Features](Rich-Social-Features)
    * [Game Testing](game-testing)
    * [Best Practices](best-practices)
    * [Sample Games](sample-games)
