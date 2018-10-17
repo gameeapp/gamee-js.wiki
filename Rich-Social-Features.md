@@ -15,6 +15,8 @@ Enables you to save progress of the game even after player leaves the game. This
 
 ![Save State](https://www.dropbox.com/s/dfdq89ra16y68y9/Save%20State.png)
 
+[Documentatation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayersavestate)
+
 ***
 
 # Replay and Ghost Mode
