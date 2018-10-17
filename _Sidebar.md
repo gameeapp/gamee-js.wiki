@@ -1,6 +1,6 @@
 1. [Overview](https://github.com/gameeapp/gamee-js/wiki)
 2. [GAMEE Principles](gamee-principles)
-3. [Guides](Guides)
+3. [Guides](first-steps)
    * [First Steps](first-steps)
    * [Rich Social Features](rich-features)
    * [Game Testing](game-testing)
