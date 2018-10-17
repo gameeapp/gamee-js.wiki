@@ -13,7 +13,7 @@
 
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
 
-![Save State](https://www.dropbox.com/s/dfdq89ra16y68y9/Save%20State.png)
+
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayersavestate)
 
@@ -25,7 +25,7 @@ If your game supports replays, players can watch how others played and comment o
 
 Ghost mode is extra feature that enables your game to save level configuration and allow others to enter it while playing versus a "ghost" from the original gameplay. Imagine that your players could play against their favorite youtuber!
 
-![Replay and Ghost mode](https://www.dropbox.com/s/qn2fks40x9jl8hg/Replays%20and%20Ghost%20mode.png?dl=0)
+![Replay and Ghost mode](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/replays-ghost-mode.jpg)
 
 This feature supports youtubers (influencers) and other influencers and gives them space to create more interesting content for their followers inside your game.
 
@@ -42,7 +42,7 @@ With shorter gameplay time and packed with action. That's what makes games inter
 
 It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
 
-![Social data](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/social-data.png)
+![Social data](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/social-data.jpg)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameegamesave)
 
@@ -72,7 +72,7 @@ These coins can be spent in games for:
 * Starter packs
 * Possibility to create some special battle with my save state or other custom data
 
-![Coins](https://www.dropbox.com/s/aq0qw05ba0s5x8v/coins.jpg?dl=0)
+![Coins](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/coins-usage.jpg)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameepurchaseitem)
 
@@ -88,7 +88,7 @@ Watch the ad to get something special:
 * Customization
 * Extra life
 
-![Rewarded ads](https://www.dropbox.com/s/ha9pjcg8vp580n0/rewarded%20video.png?dl=0)
+![Rewarded ads](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/rewarded-ads.jpg)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameeloadrewardedvideo)
 
@@ -113,7 +113,7 @@ Thanks to this method we can finally show also show info about me (as player):
 
 Platform is able to give info to game that it has been open in battles. Thanks to this feature we're able prepare better experience more fit to battles.
 
-![Battle Mode](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/battle-mode-phone.png)
+![Battle Mode](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/battle-mode.jpg)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameegameinit-adv)
 
@@ -136,7 +136,9 @@ Developers of games are finally able to influence the reach of their games. User
 * Sharing of locked things to my followers
 * Extra bonuses 
 
- ![Sharing from games](https://www.dropbox.com/s/3v5x15rx4kk8e1t/shareable%20moment%202.jpg?dl=0)
+ ![Sharing from games](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/share-custom-feed2.jpg)
+
+![Sharing from games](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/share-custom-feed.jpg)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameeshare)
 
@@ -150,6 +152,6 @@ This feature gives power to our community to create an unique content and share 
 * Usage of players save state → so all players can play the game with my progress
 * Creator could be there ins the battle as hero 
 
-![Level creator](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/level-creator.png)
+![Level creator](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/share-custom-battle.jpg)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameeshare)
