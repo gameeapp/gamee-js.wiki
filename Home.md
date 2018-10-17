@@ -1,6 +1,6 @@
 ## Overview
  
-GAMEE is the HTML5 based platform that offers immediate game experience. Players can access many games not just from the GAMEE application, but also directly from Telegram, Kik, Facebook messenger or via web. And all that with almost zero load!
+GAMEE is the HTML5 based platform that offers immediate game experience. Players can access many games not just from the GAMEE application (iOS,Android), but also on web or directly from Telegram, Viber, Kik, Facebook messenger. And all that with almost zero load!
  
 ## Gameplay experience
  
