@@ -8,8 +8,8 @@
 * Games can use in game purchases (with G-coins - GAMEE currency) + can integrate rewarded ads for monetization.
 * 5 MB maximum size. We want games to load quickly, even on slow connections. So please make your games as small as you can.
 * Scoring has to be connected to our framework. Otherwise the game wouldn't be visible in our leaderboards.
-* The game-play should be addictive - simple to understand, hard to master.
-* We highly recommend to build a feeling of progress around the simple game-play which could increase the retention and the lifetime of the game.
+* The game-play should be **addictive - simple to understand, hard to master**.
+* We highly recommend to build in the game **feeling of progress** around the simple game-play which could increase the **retention** and the **lifetime** of the game.
 
 
 ## Assets
