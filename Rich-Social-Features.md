@@ -113,7 +113,7 @@ Thanks to this method we can finally show also show info about me (as player):
 
 Platform is able to give info to game that it has been open in battles. Thanks to this feature we're able prepare better experience more fit to battles.
 
-![Battle Mode](https://www.dropbox.com/s/u8opdxr7eul6gpy/battle%20mode.png?dl=0)
+![Battle Mode](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/battle-mode-phone.png)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameegameinit-adv)
 
