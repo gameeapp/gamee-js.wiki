@@ -5,7 +5,7 @@
 * [Usage of G-coins in games](#usage-of-coins-in-games)
 * [Rewarded Ads in games](#rewarded-ads-in-games)
 * [Request Player information](#request-player-information)
-* [Battle mode - Context](
+* [Battle mode - Context](#battle-mode-context)
 * [Sharing/Sending of content from games](#sharingsending-from-games)
 * [Level creator to Battles](#level-creator-to-battles)
 
