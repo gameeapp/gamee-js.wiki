@@ -1,21 +1,18 @@
 You can use only one of the following controllers:
 
-* [FullScreen](#fullscreen-preferred)
+* [FullScreen PREFFERED](#fullscreen-preferred)
 * [OneButton](#onebutton) 
 * [TwoButtons](#twobuttons)
 * [TwoActionButtons](#twoactionbuttons)
-
-DEPRECATED Controllers
-
-* [TwoArrowsOneButton](#twoarrowsonebutton-deprecated) 
-* [TwoArrowsTwoButton](#twoarrowstwobuttons-deprecated)
-* [FourButtons](#fourbuttons-deprecated)
-* [FourArrows](#fourarrows-deprecated)
-* [FiveButtons](#fivebuttons-deprecated)
-* [SixButtons](#sixbuttons-deprecated)
-* [Joystick](#joystick-deprecated)
-* [JoystickWithButton](#joystickwithbutton-deprecated)
-* [Touch](#touch-deprecated)
+* [TwoArrowsOneButton DEPRECATED](#twoarrowsonebutton-deprecated) 
+* [TwoArrowsTwoButton DEPRECATED](#twoarrowstwobuttons-deprecated)
+* [FourButtons DEPRECATED](#fourbuttons-deprecated)
+* [FourArrows DEPRECATED](#fourarrows-deprecated)
+* [FiveButtons DEPRECATED](#fivebuttons-deprecated)
+* [SixButtons DEPRECATED](#sixbuttons-deprecated)
+* [Joystick DEPRECATED](#joystick-deprecated)
+* [JoystickWithButton DEPRECATED](#joystickwithbutton-deprecated)
+* [Touch DEPRECATED](#touch-deprecated)
 
 
 
