@@ -50,38 +50,9 @@ In-game screen with GAMEE logo.
 
 
 
-## Bonus Features
- 
-These features are optional but will make your game more engaging and attract more players.
- 
+## Social Rich Features
 
-### Save State
- 
-Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
+GAMEE is about a playing with friends. That's why your game should support our rich social features and deliver the best social gaming experience. 
 
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Save%20State.png?raw=true)
+The specification of social features you can find [HERE](https://github.com/gameeapp/gamee-js/wiki/Rich-Social-Features)
 
-
-### Replay and Ghost Mode
- 
-If your game supports replays, players can watch how others played and comment on it. Player shares it with a high score. After that, it's visible in the feed. Other players can access replay in the feed and watch a gameplay of their friends.
-
-Ghost mode is extra feature that enables your game to save level configuration and allow others to enter it while playing versus a "ghost" from the original gameplay. Imagine that your players could play against their favorite youtuber!
-
-
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Replays%20and%20Ghost%20mode.png?raw=true)
-
-
-This feature supports youtubers and other influencers and gives them space to create more interesting content for their followers inside your game.
-
-**Which games are suitable for replays and ghost mode?**
-
-With shorter gameplay time and packed with action. That's what makes games interesting to watch in replays. If you want to include ghost mode, there has to be a character or another object controlled by a player. Otherwise there isn't anything to play against.
-
-
-
-### Avatars and Scores
- 
-It's possible to display scores with avatars of players friends inside the game. This make your game more entertaining and competitive.
-
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Avatars%20in%20games.png?raw=true)
