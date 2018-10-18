@@ -52,7 +52,7 @@ In-game screen with GAMEE logo.
 
 ## Social Rich Features
 
-GAMEE is about a playing with friends. That's why your game should support our rich social features and deliver the best social gaming experience. 
+GAMEE is about playing with friends. That's why your game should support our rich social features and deliver the best social gaming experience. 
 
 The specification of social features you can find [HERE](https://github.com/gameeapp/gamee-js/wiki/Rich-Social-Features)
 
