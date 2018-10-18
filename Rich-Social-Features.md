@@ -9,6 +9,10 @@
 * [Sharing/Sending of content from games](#sharingsending-from-games)
 * [Level creator to Battles](#level-creator-to-battles)
 
+#Support of Rich Social Features by platform
+
+[Platform Feartures](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/platform-features/platform-features-support.png)
+
 # Save State
 
 Enables you to save progress of the game even after player leaves the game. This adds a possibility to:
