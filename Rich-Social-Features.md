@@ -15,13 +15,13 @@ Enables you to save progress of the game even after player leaves the game. This
 
 * Make your game level based
 * Save the progress of user
-  * unlocking achievements
-  * collecting of in game currency
+  * Unlocking achievements
+  * Collecting of in game currency
 * Have a shop in the game with
-  * skins
-  * characters
-  * new weapons
-  * and other unique game content
+  * Skins
+  * Characters
+  * New weapons
+  * And other unique game content
 
 All of this makes player's experience deeper and richer and leads to better retention.
 
