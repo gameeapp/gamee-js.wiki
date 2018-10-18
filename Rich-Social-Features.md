@@ -25,6 +25,7 @@ Enables you to save progress of the game even after player leaves the game. This
 
 All of this makes player's experience deeper and richer and leads to better retention.
 
+![Save State](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/rich-features/save-state.jpg)
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayersavestate)
 
