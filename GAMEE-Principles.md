@@ -23,14 +23,14 @@ To add your game to GAMEE, you need to provide us with a few additional assets. 
 
 Main visual representation of the game. It should include its name and some clue on it's theme.
 
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Cover%20Image.png?raw=true)
+![Game Cover Image](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/game-assets/social-cover-full.jpg)
 
 
 **Social Picture** (600x315px)
 
 Is a games preview on social networks and Kik messenger. It has to include play button and GAMEE logo.
 
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Social%20Share%20Image.png?raw=true)
+![Social Cover Image](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/game-assets/social-cover-full.jpg)
 
 
 
@@ -42,11 +42,11 @@ If you want your game to appear on [Telegram](https://telegram.me/gamee), [Viber
 
 In-game screen with GAMEE logo.
 
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx-tel.jpg?raw=true)
+![Social Cover Image](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/game-assets/social-cover.jpg)
 
-**Gif** (640x360px)
+**Gif** (320x180px)
 
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/motofx.gif?raw=true)
+![Game gif](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/game-assets/game-gif.gif)
 
 
 
