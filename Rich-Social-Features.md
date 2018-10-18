@@ -11,7 +11,7 @@
 
 #Support of Rich Social Features by platform
 
-[Platform Feartures](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/platform-features/platform-features-support.png)
+![Platform Features](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/platform-features/platform-features-support.png)
 
 # Save State
 
