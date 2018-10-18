@@ -11,8 +11,19 @@
 
 # Save State
 
-Enables you to save progress of the game even after player leaves the game. This adds a possibility to make your game level based. You can also work with unlocking achievements, skins and other collectibles in the game that makes players experience deeper and richer. All of this leads to better retention.
+Enables you to save progress of the game even after player leaves the game. This adds a possibility to:
 
+* Make your game level based
+* Save the progress of user
+* * unlocking achievements
+* * collecting of in game currency
+* Have a shop in the game with
+* * skins
+* * characters
+* * new weapons
+* and other unique game content
+
+All of this makes player's experience deeper and richer and leads to better retention.
 
 
 [Documentation for the implementation](https://github.com/gameeapp/gamee-js/wiki/Advanced-usage#gameerequestplayersavestate)
