@@ -6,11 +6,11 @@ GAMEE is the HTML5 based platform that offers immediate game experience. Players
  
 In most cases, each game is a short lobby where the player gets score points for correct progress. Upon finishing a lobby, the score is compared to his highscore and to those of friends and other players. GAMEE platform notifies the player how well he did in the game, and in case of beating his own highscore it allows him to share it with others.  
  
-![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Gameplay%20and%20Success.png?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Gameplay%20and%20Success.png?raw=true)
+![Game Play Experience](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/gameplay-experience/gameplay-experience.jpg)
  
 While players are not active, GAMEE Platform notifies them with their friend’s progress and with the important games updates. Players are being compared not just on a one game basis, but across all games in the platform. This brings the competition to the new level. 
 
-![](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/Notifications%20and%20Vs%20Score.png?raw=true)
+![Game Play Experience](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/gameplay-experience/gameplay-experience2.jpg)
  
 ## Join GAMEE with your own game!
  
