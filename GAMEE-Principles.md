@@ -36,7 +36,7 @@ Is a games preview on social networks and Kik messenger. It has to include play 
 
 ### Web & Bots (Telegram, Viber, Messenger, Kik)
 
-If you want your game to appear on [Telegram](https://telegram.me/gamee), [Viber](https://chats.viber.com/gamee/+/en) , [FB Messenger](http://m.me/gameeapp)  and Kik messenger, you have to include following assets.
+If you want your game to appear on our [web](https://gameeapp.com), [Telegram](https://telegram.me/gamee), [Viber](https://chats.viber.com/gamee/+/en) , [FB Messenger](http://m.me/gameeapp) and Kik messenger, you have to include following assets 
 
 **Cover** (640x360px)
 
