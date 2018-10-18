@@ -23,7 +23,7 @@ To add your game to GAMEE, you need to provide us with a few additional assets. 
 
 Main visual representation of the game. It should include its name and some clue on it's theme.
 
-![Game Cover Image](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/game-assets/social-cover-full.jpg)
+![Game Cover Image](https://github.com/gameeapp/gamee-js-docs/blob/master/assets/game-assets/cover-image.jpg)
 
 
 **Social Picture** (600x315px)
