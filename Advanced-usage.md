@@ -198,7 +198,7 @@ Events that the developer can store so he would be able to see statistics of the
 
 **Parameters**
 * _eventName_ -**string**- The name of the event, shouldn´t be longer than 24 characters.
-* _eventValue_ -**string**- The value of the event
+* _eventValue_ -**string**- The value of the event, shouldn´t be longer than 160 characters.
 
 *Requires declared capability "_logEvents_" during **gamee.Init**
 
