@@ -290,12 +290,14 @@ itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
 
 ### <a name="gameegameover-adv"></a>gamee.gameOver
 In addition, gameOver can send data that could be used later to run the game in the replay mode or in the ghost mode. Same data are used for both modes, to reflex that it is possible to pass also saveState.
+You can also add saveState to the function, so you may stop using **gamee.gameSave()** and just make one call to the server
 
 **Parameters**
 
 * _replayData_ -**json**- (Optional) Data to use on replay mode or ghost mode.
+* _saveState_ -**string**- (Optional) Data to use in the game.
 
-**Complete usage**
+**Usage with replayData**
 
 ```javascript
 var replayData = {
@@ -311,14 +313,7 @@ gamee.gameOver(replayData, function(error) {
 });
 ```
 
-
-You can also add saveState to the function, so you may stop using **gamee.gameSave()** and just make one call to the server
-
-**Parameters**
-
-* _saveState_ -**string**- (Optional) Data to use in the game.
-
-**Complete Usage** 
+**Usage with saveState** 
 
 ```javascript
 var saveState = JSON.stringify({"score":1000})
