@@ -1,8 +1,9 @@
-GAMEE framework provides also other functionalities that might be helpful. Using them is optional. 
+GAMEE framework provides also other functionalities that might be helpful. Using them is optional.
 
 * [gamee.gameInit](#gameegameinit-adv)
 * [gamee.updateScore](#gameeupdatescore-adv)
 * [gamee.gameSave](#gameegamesave)
+* [gamee.requestBattleData](#gameerequestbattledata)
 * [gamee.requestSocial](#gameerequestsocial)
 * [gamee.requestPlayerData](#gameerequestplayerdata)
 * [gamee.requestPlayerReplay](#gameerequestplayerreplay)
@@ -11,6 +12,7 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.showRewardedVideo](#gameeshowrewardedvideo)
+* [gamee.showSubscribeDialog](#gameeshowsubscribedialog)
 * [gamee.share](#gameeshare)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
@@ -18,16 +20,25 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 ***
 
 ### <a name="gameegameinit-adv"></a>gamee.gameInit
-In order to use some of the described functions, you must declare them first during gameInit in the gameCapabilities array. Allowed values are "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds" and "coins". 
+In order to use some of the described functions, you must declare them first during gameInit in the gameCapabilities array. Allowed values are "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds" and "coins".
+
+
+**Parameters**
+
+* controller -**string**- Controller type
+* controllerOptions -**json**- Controller options
+* gameCapabilities -**string[]**- Required game capabilities
+* callback -**callback**- Ready callback
+* silentMode -**boolean**- (Optional) Required game capabilities
+
 
 **Passing capabilities example**
-    
+
 ```javascript
 var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share",
 "logEvents","rewardedAds","coins"];
 var silentMode = true; // Default value when is parameter not pass is false
 
-// signature: controller, controllerOptions, gameCapabilities, callback
 gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
     if(error !== null)
         throw error;
@@ -41,22 +52,24 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
     var socialData = data.socialData;
     var platform = data.platform; // contains the platform the player is using
                                   // it could be "android","ios","web","mobile_web"
+    var country = data.country; // player country in ISO 3166-1 alpha-2
     var locale = data.locale; // contains the country and the language of the player
                               // for example "en_US","es_MX","pt_BZ"...
-    var gameContext = data.gameContext; // contains the context of the game it could 
-                                        // be "normal" or "battle"
-    var initData = data.initData; // json received if a player access the game through 
+    var gameContext = data.gameContext; // contains the context of the game it could
+                                        // be "normal" or "battle" or "group"
+    var initData = data.initData; // json received if a player access the game through
                                   // a post made with the "gamee.share" function
 
-
+    var playerMembershipType = data.playerMembershipType;
+    var gameContextId = data.gameContextId;
 ... // your code that should make game ready
-});
+}, silentMode);
 ```
 
 ***
 
 ### <a name="gameeupdatescore-adv"></a>gamee.updateScore
-`updateScore` can be used to send ghost score. Then score of the ghost is updated instead of score of the player. This signature can be used only in game with active ghost mode. 
+`updateScore` can be used to send ghost score. Then score of the ghost is updated instead of score of the player. This signature can be used only in game with active ghost mode.
 
 **Passing ghost score**
 
@@ -85,10 +98,10 @@ gamee.gameSave("Data you want to save");
 
 **Complete usage**
 
-If ```opt_share``` param is true, platform will trigger screen asking player to share the progress with his actual score. The game must be paused during this process. The game continues when it receives a resume message. 
+If ```opt_share``` param is true, platform will trigger screen asking player to share the progress with his actual score. The game must be paused during this process. The game continues when it receives a resume message.
 
 ```javascript
-var dataToSave = { 
+var dataToSave = {
     life: 95,
     score: 150
 };
@@ -102,7 +115,28 @@ gamee.gameSave(JSON.stringify(dataToSave), true, function(error) {
 
 ***
 
-### gamee.requestSocial 
+### gamee.requestBattleData
+**Missing description*
+
+**Parameters**
+
+* callback -**callback**- callback
+
+**Complete usage**
+
+```javascript
+gamee.requestBattleData(function (error, data) {
+
+    if (!error && data) {
+        console.log(data)
+        /* {"battle":{"id":"35a0a5e9-868e-43e9-9cff-6415ec9c13fa","name":"Destroyer test","type":"energy-limited","endTime":"2019-06-05T08:02:13+00:00","usersCount":1,"extraPool":null,"author":{"id":1234,"firstname":"Name","lastname":"Lastname","nickname":"coolnickname","photo":"https://url.com","level":12,"levelTitle":"pro","globalScore":4428,"verified":true,"membership":"basic","iFollow":false,"followersCount":103,"pairedGroup":null}}}; */
+    }
+}, playerId);
+```
+
+***
+
+### gamee.requestSocial
 Will get more social data about Gamee players. If the player is not logged in then the parameter **data.socialData.player** will be empty.
 
 *Requires declared capability "_socialData_" during **gamee.Init**
@@ -114,13 +148,13 @@ gamee.requestSocial(function (error, data) {
     if (data && data.socialData && data.socialData.friends) {
         data.socialData.friends.forEach(function (friend) {
             console.log(friend);
-            // { name : "playerName", avatar : "url?", highScore: 1000 }
-        }
+            // { name : "playerName", firstName: "John", lastName: "Wick", avatar : "url?", highScore: 1000 }
+        });
     }
 
     if (data && data.socialData && data.socialData.player) {
         console.log(data.socialData.player)
-        // {name:"playerName", highScore:1000, avatar:url, userID: 123456, coins:1000}
+        // {name:"playerName", firstName: "John", lastName: "Wick", highScore:1000, avatar:url, userID: 123456, coins:1000}
     }
 });
 ```
@@ -128,20 +162,26 @@ gamee.requestSocial(function (error, data) {
 ***
 
 ### gamee.requestPlayerData
-Will get information about the current logged in player. 
+Will get information about the current logged in player.
+
+**Parameters**
+
+* callback -**callback**- callback
+* playerId -**number**- (Optional) Requested player id data
 
 *Requires declared capability "_playerData_" during **gamee.Init**
 
 **Complete usage**
 
 ```javascript
+var playerId = 1234; // Optional
 gamee.requestPlayerData(function (error, data) {
 
     if (data && data.player) {
         console.log(data.player)
-        // {name:"playerName", highScore:1000, avatar:url, userID: 123456, coins:1000}
+        // {name:"playerName", firstName: "John", lastName: "Wick", highScore:1000, avatar:url, userID: 123456, coins:1000}
     }
-});
+}, playerId);
 ```
 
 ***
@@ -153,7 +193,7 @@ Will get information for Replay Mode.
 
 **Parameters**
 
-* _userID_ -**number**- The unique ID of the player you want to get the Replay Data. 
+* _userID_ -**number**- The unique ID of the player you want to get the Replay Data.
 
 **Complete usage**
 
@@ -171,11 +211,11 @@ gamee.requestPlayerReplay(usedID,function (error, data) {
 ***
 
 ### gamee.requestPlayerSaveState
-Will get save state of specific user. 
+Will get save state of specific user.
 
 **Parameters**
 
-* _userID_ -**number**- The unique ID of the player you want to get the Save State. 
+* _userID_ -**number**- The unique ID of the player you want to get the Save State.
 
 *Requires declared capability "_saveState_" during **gamee.Init**
 
@@ -195,7 +235,7 @@ gamee.requestPlayerSaveState(usedID,function (error, data) {
 
 ### gamee.logEvent
 
-Events that the developer can store so he would be able to see statistics of the game. 
+Events that the developer can store so he would be able to see statistics of the game.
 
 **Parameters**
 * _eventName_ -**string**- The name of the event, shouldn´t be longer than 24 characters.
@@ -212,7 +252,7 @@ gamee.logEvent("eventName","eventValue");
 ***
 
 ### gamee.loadRewardedVideo
-Function used to load rewarded ads inside the game. 
+Function used to load rewarded ads inside the game.
 Using this function, you will know if there is any ad available and ready to be shown.
 
 *Requires declared capability "_rewardedAds_" during **gamee.Init**
@@ -224,10 +264,10 @@ var isVideoReady = false
 gamee.loadRewardedVideo(function(error,data){
     if(data && data.videoLoaded){
         // video loaded and is ready to be shown using gamee.showRewardedVideo
-        isVideoReady = true 
+        isVideoReady = true
     }else{
         // video not available
-        isVideoReady = false 
+        isVideoReady = false
     }
 })
 
@@ -236,7 +276,7 @@ gamee.loadRewardedVideo(function(error,data){
 ***
 
 ### gamee.showRewardedVideo
-Function used to show rewarded ads inside the games, you should load the video first using **gamee.loadRewardedVideo**. 
+Function used to show rewarded ads inside the games, you should load the video first using **gamee.loadRewardedVideo**.
 
 *Requires declared capability "_rewardedAds_" during **gamee.Init**
 
@@ -257,8 +297,26 @@ if(isVideoReady){
 ```
 
 ***
+
+### gamee.showSubscribeDialog
+**Missing description**
+
+**Complete Usage**
+
+```javascript
+gamee.showSubscribeDialog(function (error, data) {
+    if (error !== null) {
+        // error
+    } else {
+        // Successfully show subcribe dialog. In data returns JSON
+    }
+});
+
+```
+
+***
 ### gamee.purchaseItem
-Function used to purchase items inside the game using GAMEE Coins. 
+Function used to purchase items inside the game using GAMEE Coins.
 
 **Parameters**
 
@@ -275,7 +333,7 @@ Function used to purchase items inside the game using GAMEE Coins.
 
 gamee.purchaseItem({coinsCost:50,itemName:'ball',
 itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
-                
+
     if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
         console.log('item bought')
     }else{
@@ -314,12 +372,20 @@ gamee.gameOver(replayData, function(error) {
 });
 ```
 
-**Usage with saveState** 
+**Usage with saveState**
 
 ```javascript
 var saveState = JSON.stringify({"score":1000})
 
 gamee.gameOver(null, null, saveState)
+```
+
+**Usage with share image**
+
+```javascript
+var base64Image = 'data:image/png;base64,iVBORw0K....'; // base64 example - not valid image
+
+gamee.gameOver(null, null, null, base64Image)
 ```
 
 ***
@@ -339,7 +405,7 @@ Function used to share a post on feed or battles, when another user opens a game
 **Complete usage**
 
 ```javascript
-gamee.share({score:1000, text:"Look my Score",picture:base64, 
+gamee.share({score:1000, text:"Look my Score",picture:base64,
 destination:"feed", initData:json},function(error,data){
     if(data && data.shareStatus){
         console.log("shared post successfully")
@@ -358,21 +424,21 @@ Some events like "start" comes with params. In addition this object emits also o
 **Complete usage**
 
 ```javascript
-// Will be emitted when user will start game or restart it. 
+// Will be emitted when user will start game or restart it.
 gamee.emitter.addEventListener("start", function(event) {
     ... // your code to start
     event.detail.opt_replay // if true, game must start as replay
-    event.detail.opt_ghostMode // if true, game must start in ghostMode 
+    event.detail.opt_ghostMode // if true, game must start in ghostMode
                                // (unless replay is true)
     event.detail.opt_resetState // if true, game should toss its current saveState
     event.detail.replayData // contains the replayData of the player´s next friend
                             // to beat.
 
     event.detail.callback();
-}); 
+});
 
 gamee.emitter.addEventListener("ghostHide", function(event) {
-    ... // your code to hide anything related to ghost in game. 
+    ... // your code to hide anything related to ghost in game.
 
     event.detail.callback();
 });
