@@ -25,6 +25,7 @@ In order to use some of the described functions, you must declare them first dur
 ```javascript
 var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share",
 "logEvents","rewardedAds","coins"];
+var silentMode = true; // Default value when is parameter not pass is false
 
 // signature: controller, controllerOptions, gameCapabilities, callback
 gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
