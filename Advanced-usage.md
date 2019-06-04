@@ -131,7 +131,7 @@ gamee.requestBattleData(function (error, data) {
         console.log(data)
         /* {"battle":{"id":"35a0a5e9-868e-43e9-9cff-6415ec9c13fa","name":"Destroyer test","type":"energy-limited","endTime":"2019-06-05T08:02:13+00:00","usersCount":1,"extraPool":null,"author":{"id":1234,"firstname":"Name","lastname":"Lastname","nickname":"coolnickname","photo":"https://url.com","level":12,"levelTitle":"pro","globalScore":4428,"verified":true,"membership":"basic","iFollow":false,"followersCount":103,"pairedGroup":null}}}; */
     }
-}, playerId);
+});
 ```
 
 ***
