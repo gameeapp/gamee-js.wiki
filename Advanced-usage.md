@@ -37,7 +37,7 @@ In order to use some of the described functions, you must declare them first dur
 ```javascript
 var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share",
 "logEvents","rewardedAds","coins"];
-var silentMode = true; // Default value when is parameter not pass is false
+var silentMode = true; // default value when parameter is not passed as false
 
 gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
     if(error !== null)
@@ -59,8 +59,8 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
                                         // be "normal" or "battle" or "group"
     var initData = data.initData; // json received if a player access the game through
                                   // a post made with the "gamee.share" function
-
-    var playerMembershipType = data.playerMembershipType;
+    var playerMembershipType = data.playerMembershipType; // contains the membership type of the player
+                                  // it could be "basic" or "vip"
     var gameContextId = data.gameContextId;
 ... // your code that should make game ready
 }, silentMode);
@@ -116,7 +116,7 @@ gamee.gameSave(JSON.stringify(dataToSave), true, function(error) {
 ***
 
 ### gamee.requestBattleData
-**Missing description*
+Will get data about a battle when the context is "battle". If the context is different, returns empty data.
 
 **Parameters**
 
@@ -299,7 +299,7 @@ if(isVideoReady){
 ***
 
 ### gamee.showSubscribeDialog
-**Missing description**
+Shows platform dialog for the subscription. The game should be paused while the dialog is shown.
 
 **Complete Usage**
 
@@ -355,6 +355,8 @@ You can also add saveState to the function, so you may stop using **gamee.gameSa
 
 * _replayData_ -**json**- (Optional) Data to use on replay mode or ghost mode.
 * _saveState_ -**string**- (Optional) Data to use in the game.
+* _base64Image_ -**base64**- (Optional) Base64 image to share with a user story. The image should be in format 4:3 (640x480px), 1:1 (640x640), or 3:4 (640x852). Maximum size is 150 kB.
+
 
 **Usage with replayData**
 
@@ -380,7 +382,7 @@ var saveState = JSON.stringify({"score":1000})
 gamee.gameOver(null, null, saveState)
 ```
 
-**Usage with share image**
+**Usage with base64Image**
 
 ```javascript
 var base64Image = 'data:image/png;base64,iVBORw0K....'; // base64 example - not valid image
