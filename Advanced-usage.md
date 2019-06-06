@@ -12,7 +12,7 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.showRewardedVideo](#gameeshowrewardedvideo)
-* [gamee.showSubscribeDialog](#gameeshowsubscribedialog)
+[comment]: <> * [gamee.showSubscribeDialog](#gameeshowsubscribedialog)
 * [gamee.share](#gameeshare)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
