@@ -12,7 +12,6 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.showRewardedVideo](#gameeshowrewardedvideo)
-[comment]: <> * [gamee.showSubscribeDialog](#gameeshowsubscribedialog)
 * [gamee.share](#gameeshare)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
@@ -162,7 +161,7 @@ gamee.requestSocial(function (error, data) {
 ***
 
 ### gamee.requestPlayerData
-Will get information about the current logged in player.
+Will get information about the current logged in player. If optional parameter playerID is used, it will ger information about any specific player.
 
 **Parameters**
 
@@ -297,24 +296,6 @@ if(isVideoReady){
 ```
 
 ***
-
-### gamee.showSubscribeDialog
-Shows platform dialog for the subscription. The game should be paused while the dialog is shown.
-
-**Complete Usage**
-
-```javascript
-gamee.showSubscribeDialog(function (error, data) {
-    if (error !== null) {
-        // error
-    } else {
-        // Successfully show subcribe dialog. In data returns JSON
-    }
-});
-
-```
-
-***
 ### gamee.purchaseItem
 Function used to purchase items inside the game using GAMEE Coins.
 
@@ -355,7 +336,6 @@ You can also add saveState to the function, so you may stop using **gamee.gameSa
 
 * _replayData_ -**json**- (Optional) Data to use on replay mode or ghost mode.
 * _saveState_ -**string**- (Optional) Data to use in the game.
-* _base64Image_ -**base64**- (Optional) Base64 image to share with a user story. The image should be in format 4:3 (640x480px), 1:1 (640x640), or 3:4 (640x852). Maximum size is 150 kB.
 
 
 **Usage with replayData**
@@ -380,14 +360,6 @@ gamee.gameOver(replayData, function(error) {
 var saveState = JSON.stringify({"score":1000})
 
 gamee.gameOver(null, null, saveState)
-```
-
-**Usage with base64Image**
-
-```javascript
-var base64Image = 'data:image/png;base64,iVBORw0K....'; // base64 example - not valid image
-
-gamee.gameOver(null, null, null, base64Image)
 ```
 
 ***
