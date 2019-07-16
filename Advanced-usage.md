@@ -147,8 +147,7 @@ gamee.requestSocial(function (error, data) {
     if (data && data.socialData && data.socialData.friends) {
         data.socialData.friends.forEach(function (friend) {
             console.log(friend);
-            // { name : "playerName", firstName: "John", lastName: "Wick", avatar : "url?", highScore: 1000 }
-        });
+            // {name:"playerName", firstName: "John", lastName: "Wick", highScore:1000, avatar:url, userID: 123456, coins:1000}
     }
 
     if (data && data.socialData && data.socialData.player) {
