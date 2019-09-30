@@ -8,7 +8,8 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 * [gamee.requestPlayerData](#gameerequestplayerdata)
 * [gamee.requestPlayerReplay](#gameerequestplayerreplay)
 * [gamee.requestPlayerSaveState](#gameerequestplayersavestate)
-* [gamee.purchaseItem](#gameepurchaseitem)
+* [gamee.purchaseItemWithCoins](#purchaseItemWithCoins)
+* [gamee.purchaseItemWithGems](#purchaseItemWithGems)
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.showRewardedVideo](#gameeshowrewardedvideo)
@@ -60,6 +61,11 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
                                   // a post made with the "gamee.share" function
     var playerMembershipType = data.playerMembershipType; // contains the membership type of the player
                                   // it could be "basic" or "vip"
+
+    var environment = data.environment; // development/production
+    var monetizationMethod = data.monetizationMethod; // coins/ads
+    var monetizationCostCoins = data.monetizationCostCoins; // return integer or null
+    var matchmakingUserID = data.matchmakingUserID; // UserId of user from notification click through
     var gameContextId = data.gameContextId;
 ... // your code that should make game ready
 }, silentMode);
@@ -295,7 +301,7 @@ if(isVideoReady){
 ```
 
 ***
-### gamee.purchaseItem
+### gamee.purchaseItemWithCoins
 Function used to purchase items inside the game using GAMEE Coins.
 
 **Parameters**
@@ -311,7 +317,7 @@ Function used to purchase items inside the game using GAMEE Coins.
 
 ```javascript
 
-gamee.purchaseItem({coinsCost:50,itemName:'ball',
+gamee.purchaseItemWithCoins({coinsCost:50,itemName:'ball',
 itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
 
     if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
@@ -321,6 +327,36 @@ itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
     }
     if(data.coinsLeft){ // data.coinsLeft indicates remaining amount of coins of player
         var coinsLeft = data.coinsLeft
+    }
+})
+```
+***
+### gamee.purchaseItemWithGems
+Function used to purchase items inside the game using GAMEE Gems.
+
+**Parameters**
+
+* _gemCost_ -**number**- The cost of the item.
+* _itemName_ -**string**- The name of the item.
+* _itemImage_ -**base64Image**- The image of the item.
+* _developerPayload_ -**json**- (Optional) Data to store about the purchase.
+
+*Requires declared capability "_coins_" during **gamee.Init**
+
+**Complete Usage**
+
+```javascript
+
+gamee.purchaseItemWithGems({gemsCost:50,itemName:'ball',
+itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
+
+    if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
+        console.log('item bought')
+    }else{
+        console.log('item not bought')
+    }
+    if(data.gemsLeft){ // data.gemsLeft indicates remaining amount of gems of player
+        var gemsLeft = data.gemsLeft
     }
 })
 ```
@@ -334,7 +370,9 @@ You can also add saveState to the function, so you may stop using **gamee.gameSa
 **Parameters**
 
 * _replayData_ -**json**- (Optional) Data to use on replay mode or ghost mode.
+* _callback_ -**callback**- (Optional) Callback.
 * _saveState_ -**string**- (Optional) Data to use in the game.
+* _hideOverlay_ -**boolean**- (Optional) Not show gamee overlay.
 
 
 **Usage with replayData**
@@ -361,6 +399,12 @@ var saveState = JSON.stringify({"score":1000})
 gamee.gameOver(null, null, saveState)
 ```
 
+**Usage with hideOverlay**
+
+```javascript
+
+gamee.gameOver(null, null, false, true)
+```
 ***
 ### gamee.share
 Function used to share a post on feed or battles, when another user opens a game from that post the developer will get the shared _initData_ during **gamee.gameInit()** .
