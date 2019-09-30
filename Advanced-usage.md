@@ -301,7 +301,7 @@ if(isVideoReady){
 ```
 
 ***
-### gamee.purchaseItemWithCoins
+### <a name="purchaseItemWithCoins"></a> gamee.purchaseItemWithCoins
 Function used to purchase items inside the game using GAMEE Coins.
 
 **Parameters**
@@ -331,12 +331,12 @@ itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
 })
 ```
 ***
-### gamee.purchaseItemWithGems
+### <a name="purchaseItemWithGems"></a> gamee.purchaseItemWithGems
 Function used to purchase items inside the game using GAMEE Gems.
 
 **Parameters**
 
-* _gemCost_ -**number**- The cost of the item.
+* _gemsCost_ -**number**- The cost of the item.
 * _itemName_ -**string**- The name of the item.
 * _itemImage_ -**base64Image**- The image of the item.
 * _developerPayload_ -**json**- (Optional) Data to store about the purchase.
