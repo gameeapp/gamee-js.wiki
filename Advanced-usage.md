@@ -306,7 +306,7 @@ Function used to purchase items inside the game using GAMEE Coins.
 
 **Parameters**
 
-* _coinCost_ -**number**- The cost of the item.
+* _coinsCost_ -**number**- The cost of the item.
 * _itemName_ -**string**- The name of the item.
 * _itemImage_ -**base64Image**- The image of the item.
 * _developerPayload_ -**json**- (Optional) Data to store about the purchase.
