@@ -20,7 +20,7 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 ***
 
 ### <a name="gameegameinit-adv"></a>gamee.gameInit
-In order to use some of the described functions, you must declare them first during gameInit in the gameCapabilities array. Allowed values are "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds" and "coins".
+In order to use some of the described functions, you must declare them first during gameInit in the gameCapabilities array. Allowed values are "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds", "coins" and "gems".
 
 
 **Parameters**
