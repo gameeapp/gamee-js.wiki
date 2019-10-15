@@ -36,7 +36,7 @@ In order to use some of the described functions, you must declare them first dur
 
 ```javascript
 var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share",
-"logEvents","rewardedAds","coins"];
+"logEvents","rewardedAds","coins","gems"];
 var silentMode = true; // default value when parameter is not passed as false
 
 gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
@@ -344,7 +344,7 @@ Function used to purchase items inside the game using GAMEE Gems.
 * _silentPurchase_ -**boolean**- Show purchase confirmation dialog or not.
 * _developerPayload_ -**json**- (Optional) Data to store about the purchase.
 
-*Requires declared capability "_coins_" during **gamee.Init**
+*Requires declared capability "_gems_" during **gamee.Init**
 
 **Complete Usage**
 
