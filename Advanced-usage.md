@@ -309,7 +309,9 @@ Function used to purchase items inside the game using GAMEE Coins.
 * _coinsCost_ -**number**- The cost of the item.
 * _itemName_ -**string**- The name of the item.
 * _itemImage_ -**base64Image**- The image of the item.
+* _silentPurchase_ -**boolean**- Show purchase confirmation dialog or not.
 * _developerPayload_ -**json**- (Optional) Data to store about the purchase.
+
 
 *Requires declared capability "_coins_" during **gamee.Init**
 
@@ -318,7 +320,7 @@ Function used to purchase items inside the game using GAMEE Coins.
 ```javascript
 
 gamee.purchaseItemWithCoins({coinsCost:50,itemName:'ball',
-itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
+itemImage:dataURL, silentPurchase: true, developerPayload:"Good Item"},function(error,data){
 
     if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
         console.log('item bought')
@@ -339,6 +341,7 @@ Function used to purchase items inside the game using GAMEE Gems.
 * _gemsCost_ -**number**- The cost of the item.
 * _itemName_ -**string**- The name of the item.
 * _itemImage_ -**base64Image**- The image of the item.
+* _silentPurchase_ -**boolean**- Show purchase confirmation dialog or not.
 * _developerPayload_ -**json**- (Optional) Data to store about the purchase.
 
 *Requires declared capability "_coins_" during **gamee.Init**
@@ -348,7 +351,7 @@ Function used to purchase items inside the game using GAMEE Gems.
 ```javascript
 
 gamee.purchaseItemWithGems({gemsCost:50,itemName:'ball',
-itemImage:dataURL, developerPayload:"Good Item"},function(error,data){
+itemImage:dataURL, silentPurchase: true, developerPayload:"Good Item"},function(error,data){
 
     if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
         console.log('item bought')
