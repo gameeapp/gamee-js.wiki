@@ -303,7 +303,7 @@ if(isVideoReady){
 ***
 
 ### <a name="showSubscribeDialog"></a> gamee.showSubscribeDialog
-Function used to show ___TODO_____
+Function used to show subscribe dialog on the platform side.
 
 **Complete Usage**
 
