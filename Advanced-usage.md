@@ -13,6 +13,7 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.showRewardedVideo](#gameeshowrewardedvideo)
+* [gamee.showSubscribeDialog](#showSubscribeDialog)
 * [gamee.share](#gameeshare)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
@@ -297,6 +298,22 @@ if(isVideoReady){
 	}
     })
 }
+
+```
+***
+
+### <a name="showSubscribeDialog"></a> gamee.showSubscribeDialog
+Function used to show ___TODO_____
+**gamee.showSubscribeDialog**.
+
+**Complete Usage**
+
+```javascript
+gamee.showSubscribeDialog(function (error, data) {
+   if (!error && data && data.vipPurchased) {
+      // VIP purchased
+   }
+});
 
 ```
 
