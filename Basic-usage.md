@@ -9,18 +9,17 @@ In this section you'll find the API Reference for the gamee-js framework. If you
 ***
 
 ### gamee.gameInit
-Initial handshake method, game notifies Gamee platform about its existence. After calling this command (before callback is being called), game is supposed to listen to [mute and unmute events](#gameeemitter).  
-In this phase, game is covered with half transparent layer.  
+Initial handshake method, game notifies Gamee platform about its existence. After calling this command (before the callback is being called), the game is supposed to listen to [mute and unmute events](#gameeemitter).  
+In this phase, the game is covered with semi-transparent layer.  
 
 **Simplest example**
 
 ```javascript
-// signature: controller, controllerOptions, gameCapabilities, callback
-gamee.gameInit("OneButton", {}, [], function(error, data) {
+// signature: gameCapabilities, callback
+gamee.gameInit([], function(error, data) {
     if(error !== null)
         throw error;
 
-    var myController = data.controller;
     var sound = data.sound;
 ... // your code that should make game ready
 });
@@ -29,7 +28,7 @@ gamee.gameInit("OneButton", {}, [], function(error, data) {
 ***
 
 ### gamee.gameReady
-Being called when game is ready to start. It signals game is able to recevie [start event](#gameeemitter). 
+Being called when the game is ready to start. It signals that the game is able to receive [start event](#gameeemitter). 
 
 
 **Simplest example**
@@ -50,7 +49,7 @@ gamee.gameReady(function(error) {
 ***
 
 ### gamee.updateScore
-Updates the score making it visible for player. Also score is being saved. Should be called with every score change. 
+Updates the score making it visible for the player. Also, the score is being saved. Should be called with every score change. 
 
 **Simplest example**
 
@@ -70,7 +69,7 @@ gamee.updateScore(10, function(error) {
 ***
 
 ### gamee.gameOver
-Notifies platform player ended the game. Game will be covered with half transparent layer with end screen again. 
+Notifies the platform that the player ended the game. The game will be covered with the results layer after this function is called.
 
 **Simplest example**
 
