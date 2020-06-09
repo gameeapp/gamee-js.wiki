@@ -2,6 +2,7 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 
 * [gamee.gameInit](#gameegameinit-adv)
 * [gamee.updateScore](#gameeupdatescore-adv)
+* [gamee.updateMissionProgress](#gameeupdatemissionprogress)
 * [gamee.gameSave](#gameegamesave)
 * [gamee.requestBattleData](#gameerequestbattledata)
 * [gamee.requestSocial](#gameerequestsocial)
