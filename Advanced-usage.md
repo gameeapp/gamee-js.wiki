@@ -54,8 +54,10 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
                               // for example "en_US","es_MX","pt_BZ"...
     var gameContext = data.gameContext; // contains the context of the game it could
                                         // be "normal" or "battle" or "mission"
-    var missionData = data.missionData; // contains JSON with data about specific mission {“id”:“mise50”}
-    var initData = data.initData; // json received if a player access the game with some init data
+    var missionData = data.missionData; // contains JSON with data about 
+                                        // specific mission {“id”:“mise50”}
+    var initData = data.initData; // json received if a player access the game 
+                                  // with some init data
 
     var environment = data.environment; // development/production
 
