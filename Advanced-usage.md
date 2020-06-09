@@ -10,6 +10,7 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 * [gamee.requestPlayerReplay](#gameerequestplayerreplay)
 * [gamee.requestPlayerSaveState](#gameerequestplayersavestate)
 * [gamee.logEvent](#gameelogevent)
+* [gamee.gameStart](#gameegamestart)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.showRewardedVideo](#gameeshowrewardedvideo)
 * [gamee.gameOver](#gameegameover-adv)
@@ -272,6 +273,22 @@ Events that the developer can store so he would be able to see statistics of the
 ```javascript
 gamee.logEvent("eventName","eventValue");
 ```
+***
+
+### gamee.gameStart
+
+An event that marks the actual start of gameplay.
+* games with lobby screen call gameStart once the player starts the actual gameplay
+* other games call gameStart upon receiving the [start event](https://github.com/gameeapp/gamee-js/wiki/basic-usage#gameeemitter)
+
+(!!!) Mandatory to implement for games using GameeJS 2.5 and later.
+
+**Complete usage**
+
+```javascript
+gamee.gameStart();
+```
+
 
 ***
 
@@ -370,6 +387,8 @@ gamee.gameOver(null, null, false, true)
 ### <a name="gameeemitter-adv"></a>gamee.emitter
 Some events like "start" comes with params. In addition, this object emits also other events: "ghostHide" and "ghostShow".
 
+(!!!) For games using GameeJS 2.5 and later it is **mandatory** to implement event "useExtraLife".
+
 **Complete usage**
 
 ```javascript
@@ -385,6 +404,14 @@ gamee.emitter.addEventListener("start", function(event) {
 
     event.detail.callback();
 });
+
+gamee.emitter.addEventListener("useExtraLife", function(event) {
+    ... // your code to respawn player from the death position 
+        // or the last checkpoint.
+
+    event.detail.callback();
+});
+
 
 gamee.emitter.addEventListener("ghostHide", function(event) {
     ... // your code to hide anything related to ghost in game.
