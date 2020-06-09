@@ -101,7 +101,7 @@ gamee.updateMissionProgress(10); // set mission progress to 10%
 **Another usage**
 
 ```javascript
-gamee.updateScore(10, function(error) {
+gamee.updateMissionProgress(10, function(error) {
     if(error !== null)
         throw error;
 });
