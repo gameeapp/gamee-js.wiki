@@ -85,6 +85,29 @@ gamee.updateScore(10, true, function(error) {
 
 ***
 
+### gamee.updateMissionProgress
+Updates the mission progress on the platform level, making it visible for the player after the game over. Should be called with every mission progress change. 
+
+* _progress_ -**int**- % progress of a specific mission, number in <0, 100> range
+
+*Requires declared capability "_missions_" during **gamee.Init**
+
+**Simplest example**
+
+```javascript
+gamee.updateMissionProgress(10); // set mission progress to 10%
+```
+
+**Another usage**
+
+```javascript
+gamee.updateScore(10, function(error) {
+    if(error !== null)
+        throw error;
+});
+```
+***
+
 ### gamee.gameSave
 
 * _saveState_ -**string**- Data you want to store from the game.
