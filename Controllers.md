@@ -1,12 +1,12 @@
 You can use only one of the following controllers:
 
 * [FullScreen - PREFFERED](#fullscreen-preferred)
-* [OneButton](#onebutton) 
-* [TwoButtons](#twobuttons)
-* [TwoActionButtons](#twoactionbuttons)
 
 DEPRECATED Controllers
 
+* [OneButton](#onebutton) 
+* [TwoButtons](#twobuttons)
+* [TwoActionButtons](#twoactionbuttons)
 * [TwoArrowsOneButton](#twoarrowsonebutton-deprecated) 
 * [TwoArrowsTwoButton](#twoarrowstwobuttons-deprecated)
 * [FourButtons](#fourbuttons-deprecated)
@@ -37,15 +37,15 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
 ![https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true](https://github.com/EntityB/gamee-doc-dev/blob/master/assets/controllers-selection-1.jpg?raw=true)
 
 
-### OneButton
+### OneButton (DEPRECATED)
 Controller with only one button. 
 Binded to the spacebar on web. 
 
-### TwoActionButtons
+### TwoActionButtons (DEPRECATED)
 Controller with two action buttons (without symbol). 
 Binded to the left and right arrow on web. 
 
-### TwoButtons
+### TwoButtons (DEPRECATED)
 Controller with two arrow buttons (arrow symbol).
 Binded to the left and right arrow on web. 
 
