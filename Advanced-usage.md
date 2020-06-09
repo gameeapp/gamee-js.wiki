@@ -8,20 +8,16 @@ GAMEE framework provides also other functionalities that might be helpful. Using
 * [gamee.requestPlayerData](#gameerequestplayerdata)
 * [gamee.requestPlayerReplay](#gameerequestplayerreplay)
 * [gamee.requestPlayerSaveState](#gameerequestplayersavestate)
-* [gamee.purchaseItemWithCoins](#purchaseItemWithCoins)
-* [gamee.purchaseItemWithGems](#purchaseItemWithGems)
 * [gamee.logEvent](#gameelogevent)
 * [gamee.loadRewardedVideo](#gameeloadrewardedvideo)
 * [gamee.showRewardedVideo](#gameeshowrewardedvideo)
-* [gamee.showSubscribeDialog](#showSubscribeDialog)
-* [gamee.share](#gameeshare)
 * [gamee.gameOver](#gameegameover-adv)
 * [gamee.emitter](#gameeemitter-adv)
 
 ***
 
 ### <a name="gameegameinit-adv"></a>gamee.gameInit
-In order to use some of the described functions, you must declare them first during gameInit in the gameCapabilities array. Allowed values are "saveState", "replay", "ghostMode","socialData","playerData","share","logEvents","rewardedAds", "coins" and "gems".
+In order to use some of the described functions, you must declare them first during gameInit in the gameCapabilities array. Allowed values are "saveState", "replay", "ghostMode","socialData","playerData","logEvents","rewardedAds", "missions" and "platformExtraLife".
 
 
 **Parameters**
@@ -36,8 +32,8 @@ In order to use some of the described functions, you must declare them first dur
 **Passing capabilities example**
 
 ```javascript
-var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData","share",
-"logEvents","rewardedAds","coins","gems"];
+var capabilities = ["saveState", "replay", "ghostMode", "socialData","playerData",
+"logEvents","rewardedAds","missions","platformExtraLife"];
 var silentMode = true; // default value when parameter is not passed as false
 
 gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
@@ -57,15 +53,12 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
     var locale = data.locale; // contains the country and the language of the player
                               // for example "en_US","es_MX","pt_BZ"...
     var gameContext = data.gameContext; // contains the context of the game it could
-                                        // be "normal" or "battle" or "group"
-    var initData = data.initData; // json received if a player access the game through
-                                  // a post made with the "gamee.share" function
-    var playerMembershipType = data.playerMembershipType; // contains the membership type of the player
-                                  // it could be "basic" or "vip"
+                                        // be "normal" or "battle" or "mission"
+    var missionData = data.missionData; // contains JSON with data about specific mission {“id”:“mise50”}
+    var initData = data.initData; // json received if a player access the game with some init data
 
     var environment = data.environment; // development/production
-    var monetizationMethod = data.monetizationMethod; // coins/ads
-    var monetizationCostCoins = data.monetizationCostCoins; // return integer or null
+
     var matchmakingUserID = data.matchmakingUserID; // UserId of user from notification click through
     var gameContextId = data.gameContextId;
 ... // your code that should make game ready
@@ -300,85 +293,6 @@ if(isVideoReady){
 }
 
 ```
-***
-
-### <a name="showSubscribeDialog"></a> gamee.showSubscribeDialog
-Function used to show subscribe dialog on the platform side.
-
-**Complete Usage**
-
-```javascript
-gamee.showSubscribeDialog(function (error, data) {
-   if (!error && data && data.vipPurchased) {
-      // VIP purchased
-   }
-});
-
-```
-
-***
-### <a name="purchaseItemWithCoins"></a> gamee.purchaseItemWithCoins
-Function used to purchase items inside the game using GAMEE Coins.
-
-**Parameters**
-
-* _coinsCost_ -**number**- The cost of the item.
-* _itemName_ -**string**- The name of the item.
-* _itemImage_ -**base64Image**- The image of the item.
-* _silentPurchase_ -**boolean**- Show purchase confirmation dialog or not.
-* _developerPayload_ -**json**- (Optional) Data to store about the purchase.
-
-
-*Requires declared capability "_coins_" during **gamee.Init**
-
-**Complete Usage**
-
-```javascript
-
-gamee.purchaseItemWithCoins({coinsCost:50,itemName:'ball',
-itemImage:dataURL, silentPurchase: true, developerPayload:"Good Item"},function(error,data){
-
-    if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
-        console.log('item bought')
-    }else{
-        console.log('item not bought')
-    }
-    if(data.coinsLeft){ // data.coinsLeft indicates remaining amount of coins of player
-        var coinsLeft = data.coinsLeft
-    }
-})
-```
-***
-### <a name="purchaseItemWithGems"></a> gamee.purchaseItemWithGems
-Function used to purchase items inside the game using GAMEE Gems.
-
-**Parameters**
-
-* _gemsCost_ -**number**- The cost of the item.
-* _itemName_ -**string**- The name of the item.
-* _itemImage_ -**base64Image**- The image of the item.
-* _silentPurchase_ -**boolean**- Show purchase confirmation dialog or not.
-* _developerPayload_ -**json**- (Optional) Data to store about the purchase.
-
-*Requires declared capability "_gems_" during **gamee.Init**
-
-**Complete Usage**
-
-```javascript
-
-gamee.purchaseItemWithGems({gemsCost:50,itemName:'ball',
-itemImage:dataURL, silentPurchase: true, developerPayload:"Good Item"},function(error,data){
-
-    if(data && data.purchaseStatus){ // data.purchaseStatus indicates if the player bought the item or not
-        console.log('item bought')
-    }else{
-        console.log('item not bought')
-    }
-    if(data.gemsLeft){ // data.gemsLeft indicates remaining amount of gems of player
-        var gemsLeft = data.gemsLeft
-    }
-})
-```
 
 ***
 
@@ -424,38 +338,11 @@ gamee.gameOver(null, null, saveState)
 
 gamee.gameOver(null, null, false, true)
 ```
-***
-### gamee.share
-Function used to share a post on feed or battles, when another user opens a game from that post the developer will get the shared _initData_ during **gamee.gameInit()** .
-
-**Parameters**
-
-* _score_ -**number**- (Optional) The score of the Player.
-* _text_ -**string**- The message for the post.
-* _picture_ -**base64Image**- Image for the post. The image should be in format 4:3 (640x480px), 1:1 (640x640), or 3:4 (640x852). Maximum size is 150 kB.
-* _destination_ -**string**- It can be 'feed' or 'battle', it will indicate whrere the post is going to be published.
-* _initData_ -**json**- (Optional) Data saved it to use it on the post for other players.
-
-*Requires declared capability "_share_" during **gamee.Init**
-
-**Complete usage**
-
-```javascript
-gamee.share({score:1000, text:"Look my Score",picture:base64,
-destination:"feed", initData:json},function(error,data){
-    if(data && data.shareStatus){
-        console.log("shared post successfully")
-    }else{
-        console.log("shared post failed")
-    }
-}
-
-```
 
 ***
 
 ### <a name="gameeemitter-adv"></a>gamee.emitter
-Some events like "start" comes with params. In addition this object emits also other events: "ghostHide" and "ghostShow".
+Some events like "start" comes with params. In addition, this object emits also other events: "ghostHide" and "ghostShow".
 
 **Complete usage**
 
