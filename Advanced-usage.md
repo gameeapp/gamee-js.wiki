@@ -63,6 +63,14 @@ gamee.gameInit("FullScreen", {}, capabilities, function(error, data) {
 
     var matchmakingUserID = data.matchmakingUserID; // UserId of user from notification click through
     var gameContextId = data.gameContextId;
+
+    var missionData = {
+        id: "",  //game mission or special app mission 
+        value: "", 
+        difficulty: "easy",
+        difficultyData: "", //json
+    };
+
 ... // your code that should make game ready
 }, silentMode);
 ```
